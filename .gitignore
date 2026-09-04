@@ -47,7 +47,7 @@ uploads/
 **/media/
 **/uploads/
 
-# Raw/large cookbook scan and print artifacts -- back these up outside git.
+# Raw/generated non-source artifacts -- back these up outside git unless explicitly promoted.
 *.pdf
 *.docx
 *.zip
@@ -62,9 +62,12 @@ scans/
 print-layout/book.html
 print-layout/output/
 
-# Large recipe/archive images -- keep on disk/back up separately or use Git LFS later.
-images/
-images-sm/
-*.jpg
-*.jpeg
-*.png
+# Abbondanza exception: recipe/archive JPG/PNG images are core source material.
+# Keep the curated recipe image corpus in git so agents can rebuild OCR, layouts, and app features.
+!images/
+!images/**
+!images-sm/
+!images-sm/**
+# Keep raw HEIC capture files local unless explicitly promoted.
+images/*.heic
+images/*.HEIC
