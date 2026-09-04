@@ -1,0 +1,70 @@
+# Workspace project git safety
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*secret*
+*credential*
+.data/
+**/.data/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output and caches
+.next/
+**/.next/
+dist/
+**/dist/
+build/
+**/build/
+.cache/
+**/.cache/
+.turbo/
+**/.turbo/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.tsbuildinfo
+coverage/
+
+# Logs and runtime files
+*.log
+logs/
+tmp/
+/tmp/
+.DS_Store
+
+# Runtime/media dumps need curated backup, not blind git add.
+media/
+uploads/
+**/media/
+**/uploads/
+
+# Raw/large cookbook scan and print artifacts -- back these up outside git.
+*.pdf
+*.docx
+*.zip
+*.mp4
+*.mov
+*.heic
+*.HEIC
+originals/
+raw/
+scans/
+**/scans/
+print-layout/book.html
+print-layout/output/
+
+# Large recipe/archive images -- keep on disk/back up separately or use Git LFS later.
+images/
+images-sm/
+*.jpg
+*.jpeg
+*.png

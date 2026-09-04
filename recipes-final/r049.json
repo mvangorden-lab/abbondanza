@@ -1,0 +1,41 @@
+{
+  "recipe_id": "r049",
+  "original_title": "Crispelle",
+  "english_title": "Crispelle (Italian Fried Dough)",
+  "description": "A traditional Italian fried dough recipe, often sweet, similar to doughnuts or fritters. This recipe provides two versions: a large batch suitable for feeding a crowd and a smaller batch for a modest serving. The dough is leavened and then deep-fried until golden brown.",
+  "category": "pastries",
+  "servings": "Large Batch: Fills a lasagna pan (approx. 20-30 pieces); Small Batch: Makes a plateful (approx. 8-12 pieces)",
+  "prep_time": "10 minutes active, plus 4-5 hours proofing",
+  "cook_time": "Quick frying (approx. 2-3 minutes per batch)",
+  "ingredients": [
+    "--- Large Batch ---",
+    "3 \"fists\" (or 3 full plates) all-purpose flour",
+    "2 cups granulated sugar",
+    "7 large eggs",
+    "1/2 cup solid Crisco shortening",
+    "4 packets active dry yeast",
+    "2 cups warm water (for yeast)",
+    "--- Small Batch ---",
+    "4 cups all-purpose flour",
+    "3 large eggs",
+    "2 tablespoons solid Crisco shortening",
+    "3/4 cup granulated sugar",
+    "1 packet active dry yeast",
+    "1/2 cup warm water (for yeast)",
+    "--- For Frying ---",
+    "Deep oil, for frying"
+  ],
+  "instructions": [
+    "1. For the large batch, dissolve 4 packets of yeast in 2 cups of warm water. For the small batch, dissolve 1 packet of yeast in 1/2 cup of warm water. Set aside to activate.",
+    "2. In a large mixing bowl, combine the flour, sugar, eggs, and solid Crisco shortening.",
+    "3. Add the dissolved yeast mixture to the bowl with the other ingredients.",
+    "4. Mix thoroughly until a dough forms, then knead the dough for 10 minutes until it is smooth and elastic.",
+    "5. Place the dough in a clean, lightly oiled bowl, cover with a cloth or plastic wrap, and let it rise in a warm place for 4 to 5 hours, or until it has doubled significantly in size.",
+    "6. Once the dough has risen, heat a generous amount of deep oil in a large pot or deep fryer to approximately 350-375°F (175-190°C).",
+    "7. Carefully drop spoonfuls or small pieces of the risen dough into the hot oil. Fry the crispelle in batches, turning occasionally, until they are golden brown and cooked through. Drain on paper towels before serving."
+  ],
+  "italian_transcription": "Crispelle (guardare ricetta) 3 pugni di farina (3 piatti pieni) 2 tazze zucchero (Libro) 7 uova mezza tazza crisco (senza spugna) 4 buste di lievito (si squaglia in 2 tazze d'acqua) Si riempie la teglia delle lasagne Per fare un piatto se si vogliono pochi: Con 4 tazze di farina (un piatto pieno) 3 uova 2 cucchiai di crisco (senza spugna) tre quarti di zucchero 1 busta lievito (si squaglia in mezza tazza d'acqua) Si mischia, farina zucchero uova e crisco, in ultimo il lievito e si impasta per 10 minuti. Si mettono 4 o 5 ore per allievitare, poi si friggono in deep oil.",
+  "english_translation": "Crispelle (look at recipe) 3 fists of flour (3 full plates) 2 cups sugar (Book) 7 eggs half cup crisco (without sponge) 4 packets of yeast (dissolves in 2 cups of water) It fills the lasagna pan To make a plate if you want a few: With 4 cups of flour (one full plate) 3 eggs 2 tablespoons crisco (without sponge) three quarters of sugar 1 packet yeast (dissolves in half cup of water) Mix, flour sugar eggs and crisco, lastly the yeast and knead for 10 minutes. Let rise for 4 or 5 hours, then fry in deep oil.",
+  "nonna_notes": "The note 'guardare ricetta' (look at recipe) suggests this might be a summary or a reminder to consult a more detailed version. The measurements 'pugni di farina' (fists of flour) and 'piatti pieni' (full plates) are traditional, approximate units and may require some estimation or adjustment based on desired dough consistency. 'Crisco (senza spugna)' indicates using solid shortening, not whipped or aerated Crisco. This recipe offers two distinct quantities: a large batch that 'fills a lasagna pan' and a smaller batch that 'makes a plateful'.",
+  "original_text": "Crispelle (guardare ricetta)\n3 pugni di farina (3 piatti pieni)\n2 tazze zucchero (Libro)\n7 uova\nmezza tazza crisco (senza spugna)\n4 buste di lievito (si squaglia in 2 tazze d'acqua)\nSi riempie la teglia delle lasagne\n\nPer fare un piatto se si vogliono pochi: Con\n4 tazze di farina (un piatto pieno)\n3 uova\n2 cucchiai di crisco (senza spugna)\ntre quarti di zucchero\n1 busta lievito (si squaglia in mezza tazza d'acqua)\n\nSi mischia, farina zucchero uova e crisco, in ultimo il lievito e si impasta per 10 minuti.\nSi mettono 4 o 5 ore per allievitare,\npoi si friggono in deep oil."
+}

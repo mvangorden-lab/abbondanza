@@ -1,0 +1,62 @@
+{
+  "recipe_id": "r006",
+  "original_title": "Untitled",
+  "english_title": "Nonna's Sweet Fritters",
+  "description": "A simple, sweet fried dough treat, perfect for a snack or dessert. These light and airy fritters are a family favorite, easy to make and always a crowd-pleaser.",
+  "category": "cakes",
+  "servings": "72+ fritters (6 dozen)",
+  "prep_time": "20 minutes",
+  "cook_time": "30-40 minutes",
+  "ingredients": [
+    {
+      "amount": "3 cups",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "1/2 cup",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "2 teaspoons",
+      "ingredient": "baking powder"
+    },
+    {
+      "amount": "1/2 teaspoon",
+      "ingredient": "salt"
+    },
+    {
+      "amount": "2 large",
+      "ingredient": "eggs"
+    },
+    {
+      "amount": "1 1/2 cups",
+      "ingredient": "milk"
+    },
+    {
+      "amount": "1 teaspoon",
+      "ingredient": "vanilla extract"
+    },
+    {
+      "amount": "4-6 cups",
+      "ingredient": "vegetable oil (for frying)"
+    },
+    {
+      "amount": "1/2 cup",
+      "ingredient": "powdered sugar (for dusting, optional)"
+    }
+  ],
+  "instructions": [
+    "In a large bowl, whisk together the flour, granulated sugar, baking powder, and salt.",
+    "In a separate bowl, whisk the eggs, milk, and vanilla extract until well combined.",
+    "Pour the wet ingredients into the dry ingredients and mix until just combined. Do not overmix; a few lumps are okay.",
+    "Heat vegetable oil in a deep pot or Dutch oven to 350°F (175°C).",
+    "Drop in batter by heaping tablespoonfuls, cooking a few at a time to avoid overcrowding the pot.",
+    "Cook for 2-3 minutes per side, turning once, being careful not to over brown them.",
+    "Remove with a perforated spoon and transfer to a plate lined with paper towels to drain excess oil.",
+    "Repeat with the remaining batter. Serve warm, optionally dusted with powdered sugar."
+  ],
+  "italian_transcription": "",
+  "english_translation": "",
+  "nonna_notes": "Be careful not to over brown them, Nonna always said! Cook them a few at a time so they don't stick together and get nice and golden. And remember, a little extra love makes them taste even better!",
+  "original_text": "Drop in batter by heaping\ntablespoonfuls. Cook few at\na time, be careful not to\nover brown them. Remove\nwith perforated spoon.\nMakes 6 dozens or more"
+}

@@ -1,0 +1,51 @@
+{
+  "recipe_id": "r081",
+  "original_title": "Untitled",
+  "english_title": "Nonna's Classic Butter Cookies",
+  "description": "A simple, melt-in-your-mouth butter cookie recipe, perfect for sharing with family and friends. These delicate cookies are a staple for any gathering.",
+  "category": "cakes",
+  "servings": "36-48 cookies (3-4 dozens)",
+  "prep_time": "30 minutes",
+  "cook_time": "10-12 minutes per batch",
+  "ingredients": [
+    {
+      "amount": "1 cup (2 sticks)",
+      "ingredient": "unsalted butter, softened"
+    },
+    {
+      "amount": "1/2 cup",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "1 large",
+      "ingredient": "egg yolk"
+    },
+    {
+      "amount": "1 teaspoon",
+      "ingredient": "vanilla extract"
+    },
+    {
+      "amount": "2 cups",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "1/4 teaspoon",
+      "ingredient": "salt"
+    }
+  ],
+  "instructions": [
+    "In a large bowl, cream together the softened butter and granulated sugar until light and fluffy.",
+    "Beat in the egg yolk and vanilla extract until well combined.",
+    "In a separate bowl, whisk together the all-purpose flour and salt.",
+    "Gradually add the dry ingredients to the wet ingredients, mixing until just combined and a soft dough forms. Do not overmix.",
+    "Wrap the dough in plastic wrap and chill in the refrigerator for at least 30 minutes.",
+    "Preheat oven to 375°F (190°C). On a lightly floured surface, roll out the dough to about 1/4-inch thickness.",
+    "Cut out cookies using your favorite cookie cutters and place them on ungreased baking sheets.",
+    "Bake for 10-12 minutes, or until the edges are lightly golden.",
+    "Let cookies cool on the baking sheets for a few minutes before transferring them to a wire rack to cool completely."
+  ],
+  "italian_transcription": "",
+  "english_translation": "",
+  "nonna_notes": "Nonna always said, 'Make plenty, because these disappear fast! Especially when the grandkids are around.' Don't forget to share with your neighbors!",
+  "original_text": "Make 3 to 4 dozens"
+}

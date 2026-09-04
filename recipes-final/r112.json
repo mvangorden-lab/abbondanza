@@ -1,0 +1,62 @@
+{
+  "recipe_id": "r112",
+  "original_title": "Banana cake",
+  "english_title": "Banana Cake",
+  "description": "A classic, moist banana cake recipe, perfect for using up ripe bananas. This family recipe features a light and airy texture thanks to the addition of beaten egg whites, making it a delightful treat for any occasion.",
+  "category": "cakes",
+  "servings": "12-16",
+  "prep_time": "20 minutes",
+  "cook_time": "35 minutes",
+  "ingredients": [
+    {
+      "amount": "2 cups",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "1 1/2 cups",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "3 teaspoons",
+      "ingredient": "baking powder"
+    },
+    {
+      "amount": "1/2 teaspoon",
+      "ingredient": "salt"
+    },
+    {
+      "amount": "1/2 cup",
+      "ingredient": "vegetable oil"
+    },
+    {
+      "amount": "7 large",
+      "ingredient": "eggs, separated"
+    },
+    {
+      "amount": "1-2 (about 1 cup)",
+      "ingredient": "ripe bananas, mashed"
+    },
+    {
+      "amount": "3/4 cup",
+      "ingredient": "cold water"
+    },
+    {
+      "amount": "1/2 teaspoon",
+      "ingredient": "cream of tartar"
+    }
+  ],
+  "instructions": [
+    "Preheat oven to 350°F (175°C). Grease and flour a 9x13 inch baking pan or two 8-inch round cake pans.",
+    "In a large bowl, whisk together the flour, sugar, baking powder, and salt.",
+    "In a separate medium bowl, combine the vegetable oil, egg yolks, mashed bananas, and cold water. Mix until well combined.",
+    "Pour the wet ingredients into the dry ingredients and mix until just combined. Be careful not to overmix.",
+    "In a clean, separate bowl, beat the egg whites with the cream of tartar using an electric mixer until stiff peaks form.",
+    "Gently fold the beaten egg whites into the banana batter in two additions until no streaks remain and the batter is light and airy.",
+    "Pour the batter into the prepared baking pan(s) and bake for 30-40 minutes, or until a wooden skewer inserted into the center comes out clean.",
+    "Let the cake cool in the pan for 10 minutes before inverting onto a wire rack to cool completely."
+  ],
+  "italian_transcription": "2 tazze di farina, una tazza e mezza di zucchero, 3 cucchiai piccoli di Baking, un pizzico di sale (Powder). Ora si mischia. Mezza tazza d'olio, 7 uova; i rossi (il bianco si mette in un'altra scodella). Una o due banane smesciate. 3 quarti d'acqua fredda (poco di e si sbatte tutto con meno di il cucchiaio; una tazza). Poi nella scodella con i bianchi dell'uova si mette mezzo cucchiaio piccolo di cream tartar e si sbatte sotto la macchinetta, finché è duro il bianco, si mischia a poco a poco; e si mette nella",
+  "english_translation": "2 cups of flour, one and a half cups of sugar, 3 small spoons of Baking (powder), a pinch of salt (Powder). Now mix. Half a cup of oil, 7 eggs; the yolks (the white is put in another bowl). One or two mashed bananas. 3/4 cold water (a little bit and beat everything with less than the spoon; a cup). Then in the bowl with the egg whites, put half a small spoon of cream of tartar and beat with the machine, until the white is stiff, mix little by little; and put into the...",
+  "nonna_notes": "Remember to separate the egg yolks from the whites! Mash those bananas well. When you beat the egg whites, use the machine until they are good and stiff, then fold them into the batter little by little. And then you put it in the...",
+  "original_text": "Banana cake\n2 tazze di farina\nuna tazza e mezza di zucchero\n3 cucchiai piccoli di Baking\nun pizzico di sale (Powder)\nOra si mischia\nmezza tazza d'olio\n7 uova; i rossi (il bianco si mette\nuna o due banane in un'altra\nsmesciate scodella)\n3 quarti d'acqua fredda (poco di\ne si sbatte tutto con meno di\nil cucchiaio; una tazza)\nPoi nella scodella con i bianchi\ndell'uova si mette mezzo\ncucchiaio piccolo di cream\ntartar e si sbatte\nsotto la macchinetta,\nfinché e duro il bianco,\nsi mischia a poco a\npoco; e si mette nella"
+}

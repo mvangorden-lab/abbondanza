@@ -1,0 +1,29 @@
+{
+  "recipe_id": "r167",
+  "original_title": "gnocchi",
+  "english_title": "Simple Potato Gnocchi",
+  "description": "A beloved family recipe for tender, homemade potato gnocchi, perfect as a comforting base for your favorite sauce. This straightforward method yields light and airy dumplings.",
+  "category": "savory",
+  "servings": "4 servings",
+  "prep_time": "45 minutes",
+  "cook_time": "10 minutes",
+  "ingredients": [
+    "2 medium Russet potatoes (about 1 pound), for mashing",
+    "1 cup all-purpose flour",
+    "1 tablespoon unsalted butter, melted",
+    "1 large egg",
+    "Pinch of salt"
+  ],
+  "instructions": [
+    "Step 1: Prepare the potatoes. Boil the Russet potatoes in their skins until very tender, about 20-30 minutes. Drain, peel while still warm, and mash thoroughly until completely smooth. Measure out 1 cup of the mashed potato.",
+    "Step 2: Form the dough. On a clean work surface or in a large bowl, combine the 1 cup of mashed potato, 1 cup of flour, 1 tablespoon of melted butter, 1 egg, and a pinch of salt. Gently mix with your hands until a shaggy dough forms.",
+    "Step 3: Knead lightly. Knead the dough very lightly for 1-2 minutes, just until it comes together and is smooth. Be careful not to overwork the dough, as this can make the gnocchi tough.",
+    "Step 4: Shape the gnocchi. Divide the dough into 2-3 portions. Roll each portion into a long rope, about 1/2 inch thick. Cut the ropes into 3/4-inch pieces. Optionally, roll each piece over the tines of a fork or a gnocchi board to create ridges that will hold sauce.",
+    "Step 5: Cook the gnocchi. Bring a large pot of generously salted water to a rolling boil. Carefully drop the gnocchi into the boiling water in batches, being careful not to overcrowd the pot. Cook for 2-3 minutes, or until they float to the surface. Let them cook for another 30 seconds after floating.",
+    "Step 6: Serve. Remove the cooked gnocchi with a slotted spoon and serve immediately with your favorite sauce, such as marinara, pesto, or a simple butter and sage sauce."
+  ],
+  "italian_transcription": "",
+  "english_translation": "",
+  "nonna_notes": "The original recipe clarifies that '2 baking russet patato boiled & mesh' are needed to yield the 1 cup of mashed potato. The word 'russet' was initially crossed out, suggesting flexibility in potato choice, but then confirmed, indicating a preference for this starchy variety for light gnocchi. The 'mash' instruction was a key hint for preparation.",
+  "original_text": "gnocchi\n1 cup flour\n1 cup patato\nmash\n1 table spoon\nbutter\n1 egg\npinch salt\n\n(circled)\n2 baking\nrusset (crossed out)\npatato\nboiled & mesh"
+}

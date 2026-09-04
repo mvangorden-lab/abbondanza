@@ -1,0 +1,60 @@
+{
+  "recipe_id": "r044",
+  "original_title": "Untitled",
+  "english_title": "Nonna's Simple Vanilla Bundt Cake",
+  "description": "A classic, moist vanilla cake baked in a tube pan, perfect for any occasion. This recipe uses a special two-stage baking method for a perfectly golden crust and tender crumb.",
+  "category": "cakes",
+  "servings": "10-12",
+  "prep_time": "20 minutes",
+  "cook_time": "65 minutes",
+  "ingredients": [
+    {
+      "amount": "2 ½ cups",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "1 ½ cups",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "1 cup (2 sticks)",
+      "ingredient": "unsalted butter, softened"
+    },
+    {
+      "amount": "4 large",
+      "ingredient": "eggs"
+    },
+    {
+      "amount": "1 cup",
+      "ingredient": "whole milk"
+    },
+    {
+      "amount": "2 teaspoons",
+      "ingredient": "baking powder"
+    },
+    {
+      "amount": "1 teaspoon",
+      "ingredient": "vanilla extract"
+    },
+    {
+      "amount": "½ teaspoon",
+      "ingredient": "salt"
+    }
+  ],
+  "instructions": [
+    "Preheat your oven to 325°F (160°C). Thoroughly grease and flour a 10-inch tube pan.",
+    "In a medium bowl, whisk together the flour, baking powder, and salt. Set aside.",
+    "In a large bowl, cream the softened butter and granulated sugar with an electric mixer until light and fluffy.",
+    "Beat in the eggs one at a time, mixing well after each addition. Stir in the vanilla extract.",
+    "Gradually add the dry ingredients to the wet ingredients, alternating with the milk, beginning and ending with the dry ingredients. Mix until just combined, being careful not to overmix.",
+    "Pour the batter evenly into the prepared tube pan.",
+    "Bake at 325°F (160°C) for 55 minutes.",
+    "Increase the oven temperature to 350°F (175°C) and continue baking for another 10 minutes, or until a wooden skewer inserted into the center comes out clean.",
+    "Let the cake cool in the pan on a wire rack for 15 minutes before inverting it onto the rack to cool completely.",
+    "Serve plain or with a dusting of powdered sugar."
+  ],
+  "italian_transcription": "",
+  "english_translation": "",
+  "nonna_notes": "My Nonna always said the two-stage baking makes the cake perfectly golden and moist inside. Don't peek too much while it's baking, or it might fall!",
+  "original_text": "10 inch tube pan.\nBake 325 % in oven\nfor 55 minules.\nthen 10 minutes more\nin 350 oven."
+}

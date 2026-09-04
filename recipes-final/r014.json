@@ -1,0 +1,62 @@
+{
+  "recipe_id": "r014",
+  "original_title": "Crispelle",
+  "english_title": "Crispelle (Sweet Fried Dough)",
+  "description": "Traditional Italian sweet fried dough, light and airy, perfect for a festive treat or dessert. These crispelle are subtly flavored and fried until golden brown.",
+  "category": "cakes",
+  "servings": "12-16 crispelle",
+  "prep_time": "30 minutes (plus 1-2 hours rise time)",
+  "cook_time": "20-30 minutes",
+  "ingredients": [
+    {
+      "amount": "8 cups",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "2 cups",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "7 large",
+      "ingredient": "eggs"
+    },
+    {
+      "amount": "½ cup",
+      "ingredient": "anise liqueur (such as Sambuca or Anisette)"
+    },
+    {
+      "amount": "3 packets (approx. 21g or 6.75 tsp)",
+      "ingredient": "active dry yeast"
+    },
+    {
+      "amount": "2 cups",
+      "ingredient": "warm water (105-115°F / 40-46°C)"
+    },
+    {
+      "amount": "Pinch",
+      "ingredient": "sugar (for yeast)"
+    },
+    {
+      "amount": "As needed",
+      "ingredient": "vegetable oil, for frying"
+    },
+    {
+      "amount": "Optional",
+      "ingredient": "powdered sugar, for dusting"
+    }
+  ],
+  "instructions": [
+    "In a small bowl, dissolve the yeast and a pinch of sugar in the warm water. Let it sit for 5-10 minutes until foamy, indicating the yeast is active.",
+    "In a very large bowl, whisk together the flour and the remaining granulated sugar. Create a well in the center of the dry ingredients.",
+    "Add the eggs, anise liqueur, and the activated yeast mixture into the well.",
+    "Mix with a sturdy spoon or your hands until a shaggy dough forms. Turn the dough out onto a lightly floured surface and knead for 8-10 minutes until it is smooth and elastic.",
+    "Lightly oil a clean large bowl. Place the dough in the bowl, turning once to coat. Cover the bowl with plastic wrap or a clean kitchen towel and let it rise in a warm place for 1-2 hours, or until doubled in size.",
+    "Heat about 2-3 inches of vegetable oil in a deep pot or Dutch oven to 350°F (175°C).",
+    "Carefully drop spoonfuls of the risen dough into the hot oil, being careful not to overcrowd the pot. Fry for 2-3 minutes per side, or until golden brown and cooked through.",
+    "Remove the crispelle with a slotted spoon and transfer them to a paper towel-lined plate to drain excess oil. Serve warm, optionally dusted with powdered sugar."
+  ],
+  "italian_transcription": "Crispelle\n3 piatti pieni di farina\n2 tazze di zucchero\n7 uova\n½ tazza di eriseo\n3 buste di lievito, si squaglia in 2 tazze d'acqua.\nSe si vogliono fare pochi:\n1 piatto di farina pieno\n3 quarti di zucchero\n2 cucchiai grandi di eriseo\n3 uova,\n1 busta di lievito; squagliato in mezza tazza d'acqua, si può mettere un poco di più.",
+  "english_translation": "Crispelle\n3 full plates of flour\n2 cups of sugar\n7 eggs\n½ cup of eriseo (anise liqueur)\n3 packets of yeast, dissolved in 2 cups of water.\nIf you want to make a small batch:\n1 full plate of flour\n¾ cup of sugar\n2 large spoons of eriseo (anise liqueur)\n3 eggs,\n1 packet of yeast; dissolved in half a cup of water, you can add a little more.",
+  "nonna_notes": "My Nonna always said, 'If you want to make a smaller batch, use 1 full plate of flour, ¾ cup sugar, 2 large spoons of 'eriseo' (which we think means anise liqueur for that special flavor!), 3 eggs, and 1 packet of yeast dissolved in half a cup of water.' She also noted, 'You can put a little more' liquid if the dough feels too stiff, so don't be afraid to adjust!",
+  "original_text": "Crispelle\n3 piatti pieni di farina\n2 tazze di zucchero\n7 uova\n½ tazza di eriseo\n3 buste di lievito, si squaglia\nin 2 tazze d'acqua.\nSe si vogliono fare pochi:\n1 piatto di farina pieno\n3 quarti di zucchero\n2 cucchiai grandi di eriseo\n3 uova,\n1 busta di lievito;\nsquagliato in mezza\ntazza d'acqua, si può\nmettere un poco di più over"
+}

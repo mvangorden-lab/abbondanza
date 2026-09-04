@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abbondanza Cookbook -- Family Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1777177929" />
+</head>
+<body class="recipe-page login-page">
+  <div class="page-ornament ornament-left"></div>
+  <div class="page-ornament ornament-right"></div>
+  <main class="login-shell">
+    <section class="login-card card parchment">
+      <p class="eyebrow">La Famiglia Abbondanza</p>
+      <h1>Welcome back to the family kitchen</h1>
+      <p class="lede">Step into the cookbook, chat with Nonna Forno, and keep the recipes warm for the next generation.</p>
+
+      <form id="loginForm" class="stack-md">
+        <label>
+          <span>Username</span>
+          <input type="text" name="username" autocomplete="username" required />
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" autocomplete="current-password" required />
+        </label>
+        <button type="submit" class="btn-primary">Enter the cucina</button>
+        <p id="loginStatus" class="status-text" aria-live="polite"></p>
+      </form>
+
+      <div class="login-footer">
+        <div>
+          <h2>Inside you'll find</h2>
+          <ul>
+            <li>Family recipes and cookbook notes</li>
+            <li>A chat with Nonna Forno</li>
+            <li>A place to preserve kitchen memory</li>
+          </ul>
+        </div>
+        <div class="qr-placeholder">
+          <span>QR chat link</span>
+          <div class="qr-box">Coming soon</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="auth.js?v=1777177929"></script>
+</body>
+</html>

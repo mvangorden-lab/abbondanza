@@ -1,0 +1,54 @@
+{
+  "recipe_id": "r015",
+  "original_title": "Untitled",
+  "english_title": "Nonna's Simple Fried Dough",
+  "description": "A versatile, soft dough perfect for sweet or savory fried treats, just like Nonna used to make. The key is patience and a very soft dough.",
+  "category": "cakes",
+  "servings": "6-8 fritters",
+  "prep_time": "20 minutes",
+  "cook_time": "15 minutes",
+  "ingredients": [
+    {
+      "amount": "250g",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "150ml",
+      "ingredient": "warm water (or milk)"
+    },
+    {
+      "amount": "7g",
+      "ingredient": "active dry yeast (1 packet)"
+    },
+    {
+      "amount": "1 tbsp",
+      "ingredient": "sugar"
+    },
+    {
+      "amount": "Pinch",
+      "ingredient": "salt"
+    },
+    {
+      "amount": "Enough for frying",
+      "ingredient": "vegetable oil"
+    },
+    {
+      "amount": "Optional",
+      "ingredient": "powdered sugar or honey for serving"
+    }
+  ],
+  "instructions": [
+    "In a large bowl, dissolve yeast and sugar in warm water. Let sit for 5 minutes until foamy.",
+    "Add flour and salt to the yeast mixture. Mix until a very soft, sticky dough forms.",
+    "Cover the bowl and let the dough rise in a warm place for about an hour, or until doubled in size.",
+    "Gently turn the dough out onto a lightly floured surface. Shape into small balls or strands (filarle).",
+    "Place the shaped dough pieces back into the bowl or on a floured tray, cover, and let rise for another 1-2 hours, or until significantly puffed and light.",
+    "Heat vegetable oil in a deep pot to 170-180°C (340-350°F).",
+    "Fry the dough pieces in batches until golden brown and cooked through, about 2-3 minutes per side.",
+    "Remove with a slotted spoon and drain on paper towels. Serve warm, optionally dusted with powdered sugar or drizzled with honey."
+  ],
+  "italian_transcription": "Appigliarli piuttosto molli; lasciarli crescere per un ora, nella cassarola; poi filarle e lasciarli crescere, per una altra ora o due secondo finché non lievite.",
+  "english_translation": "Make them quite soft; let them rise for an hour, in the pot; then shape them and let them rise for another hour or two until they are leavened.",
+  "nonna_notes": "Nonna always said the secret to a good dough is patience! Don't rush the rising, especially the second one. And remember, the dough should be 'molli' – quite soft and a little sticky – that's how you get those light, airy fritters. She'd often say 'filarle' which means to shape them, sometimes into little strands or balls, whatever you prefer. Just make sure they're nice and puffy before frying!",
+  "original_text": "Appigliarli piuttosto\nmolli;\nlasciarli crescere\nper un ora, nella\ncassarola; poi\nfilarle e lasciarli\ncrescere, per una\naltra ora o due\nsecondo finché non\nlievite."
+}

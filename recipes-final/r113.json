@@ -1,0 +1,67 @@
+{
+  "recipe_id": "r113",
+  "original_title": "Cassarola col tubo!",
+  "english_title": "Tube Casserole",
+  "description": "A comforting baked pasta dish featuring tube-shaped pasta, rich marinara sauce, and a blend of cheeses, baked to golden perfection. Perfect for family dinners.",
+  "category": "savory",
+  "servings": "6-8",
+  "prep_time": "20 minutes",
+  "cook_time": "65 minutes",
+  "ingredients": [
+    {
+      "amount": "1 lb",
+      "ingredient": "tube pasta (rigatoni, ziti, or penne)"
+    },
+    {
+      "amount": "1 tbsp",
+      "ingredient": "olive oil"
+    },
+    {
+      "amount": "28 oz can",
+      "ingredient": "marinara sauce"
+    },
+    {
+      "amount": "15 oz",
+      "ingredient": "ricotta cheese"
+    },
+    {
+      "amount": "1 large",
+      "ingredient": "egg"
+    },
+    {
+      "amount": "1/2 cup",
+      "ingredient": "grated Parmesan cheese, plus more for topping"
+    },
+    {
+      "amount": "2 cups",
+      "ingredient": "shredded mozzarella cheese"
+    },
+    {
+      "amount": "to taste",
+      "ingredient": "salt"
+    },
+    {
+      "amount": "to taste",
+      "ingredient": "black pepper"
+    },
+    {
+      "amount": "optional",
+      "ingredient": "fresh basil or parsley for garnish"
+    }
+  ],
+  "instructions": [
+    "Cook pasta according to package directions until al dente. Drain and set aside.",
+    "In a large bowl, combine ricotta cheese, egg, 1/4 cup Parmesan, salt, and pepper.",
+    "In a separate large bowl, gently mix the cooked pasta with the marinara sauce.",
+    "Spread half of the pasta mixture into a 9x13 inch baking dish. Top with dollops of the ricotta mixture and half of the mozzarella cheese.",
+    "Layer the remaining pasta mixture over the cheese. Top with the remaining mozzarella and Parmesan cheese.",
+    "Preheat oven to 325°F (160°C).",
+    "Bake for 55 minutes, or until bubbly and heated through.",
+    "Increase oven temperature to 350°F (175°C) and bake for an additional 10 minutes, or until the top is golden brown and crispy.",
+    "Let rest for 5-10 minutes before serving. Garnish with fresh herbs if desired."
+  ],
+  "italian_transcription": "Cassarola col tubo! si mette il forno a 325; e si cucina Per 55 minuti all'ultimo si alza il forno a 350 e si lascia altre 10 minuti;",
+  "english_translation": "Casserole with the tube! The oven is set to 325; and it cooks for 55 minutes. At the end, the oven is raised to 350 and it is left for another 10 minutes;",
+  "nonna_notes": "Nonna always said to keep an eye on it, especially when you crank up the heat at the end! That's when it gets nice and bubbly and perfectly golden on top. Don't rush that last bit!",
+  "original_text": "Cassarola col tubo!\nsi mette il forno\na 325; e si cucina\nPer 55 minuti\nall'ultimo si alza\nil forno a 350\ne si lascia altre\n10 minuti;"
+}

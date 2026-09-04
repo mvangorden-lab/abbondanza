@@ -1,0 +1,29 @@
+{
+  "recipe_id": "r003",
+  "original_title": "Pinapple Cookies.",
+  "english_title": "Pineapple Cream Cheese Cookies",
+  "description": "A tender, buttery cookie recipe from a cherished family collection, featuring cream cheese for a delightfully soft texture. Despite the name, no pineapple is explicitly listed in the ingredients, leaving a charming mystery to this simple, classic treat.",
+  "category": "cookies",
+  "servings": "Approximately 2-3 dozen small cookies",
+  "prep_time": "20 minutes",
+  "cook_time": "10-15 minutes",
+  "ingredients": [
+    "3 large egg yolks",
+    "1 stick (1/2 cup) unsalted butter, melted",
+    "2 ½ cups all-purpose flour",
+    "2 tablespoons granulated sugar",
+    "1 (8-ounce) block cream cheese, softened"
+  ],
+  "instructions": [
+    "1. In a large mixing bowl, beat the egg yolks with the granulated sugar until the mixture is light and fluffy.",
+    "2. Gradually incorporate the melted butter into the egg mixture, mixing until well combined.",
+    "3. Add the softened cream cheese and the flour to the bowl. Mix until a soft dough forms. The original recipe suggests you can work half the dough in a stand mixer or food processor and half by hand, or combine methods as preferred.",
+    "4. Preheat your oven to 350°F (175°C). Line a baking sheet with parchment paper.",
+    "5. Using a teaspoon, scoop small portions of the dough and roll them into small, uniform balls. Place them about 1 inch apart on the prepared baking sheet.",
+    "6. Bake for 10-15 minutes, or until the edges of the cookies are lightly golden. Let cool on the baking sheet for a few minutes before transferring to a wire rack to cool completely."
+  ],
+  "italian_transcription": "~~Frecetta~~ Il rosso di tre uova, una tavoletta di burro, 2 tazze e mezza di farina, due cucchiai di Zucchero, una tavoletta di cream cheese Si sbattono le uova con lo Zucchero e il burro squagliato e poi si mette il di cream cheese la farina, si può lavora la metà nella macchinetta e la metà a mano, con ~~un~~ ad un cucchiaino prende un po e formi una pallina e si mettono",
+  "english_translation": "~~Recipe~~ The yolks of three eggs, one stick of butter, 2 and a half cups of flour, two tablespoons of sugar, one block of cream cheese. Beat the eggs with the sugar and the melted butter, and then add the cream cheese, the flour. You can work half [the dough] in a machine and half by hand. With a teaspoon, take a little and form a ball and place them.",
+  "nonna_notes": "The original title is 'Pinapple Cookies,' but no pineapple is listed in the ingredients. This might be a family secret, a missing ingredient, or simply a charming misnomer! The recipe notes working the dough 'half in a machine and half by hand,' suggesting a preference for a specific texture or a way to manage a larger batch. The instruction to 'take a little with a teaspoon and form a ball' indicates small, simple cookies. The word 'Frecetta' was crossed out, likely a false start for 'Ricetta' (Recipe).",
+  "original_text": "Pinapple Cookies.\n~~Frecetta~~ Il rosso di tre uova, una\ntavoletta di burro, 2 tazze e mezza di\nfarina, due cucchiai di Zucchero, una\ntavoletta di cream cheese\nSi sbattono le uova con lo Zucchero e\nil burro squagliato e poi si mette il\ndi cream cheese la farina, si può lavora\nla metà nella macchinetta e la metà\na mano, con ~~un~~ ad un cucchiaino prende un\npo e formi una pallina e si mettono"
+}

@@ -1,0 +1,59 @@
+{
+  "recipe_id": "r059",
+  "original_title": "Crespelle",
+  "english_title": "Crespelle",
+  "description": "A traditional Italian fried dough, lightly sweetened and perfect for a snack or dessert. The dough is left to rise for several hours, resulting in a soft and airy texture when fried.",
+  "category": "cakes",
+  "servings": "12-16 pieces",
+  "prep_time": "4 hours 30 minutes",
+  "cook_time": "20-30 minutes",
+  "ingredients": [
+    {
+      "amount": "4 cups",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "3/4 cup",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "3 large",
+      "ingredient": "eggs"
+    },
+    {
+      "amount": "2 tablespoons",
+      "ingredient": "vegetable shortening (Crisco), melted"
+    },
+    {
+      "amount": "1 packet (2 1/4 teaspoons)",
+      "ingredient": "active dry yeast"
+    },
+    {
+      "amount": "3/4 cup",
+      "ingredient": "warm water (105-115°F)"
+    },
+    {
+      "amount": "as needed",
+      "ingredient": "vegetable oil for deep frying"
+    },
+    {
+      "amount": "optional",
+      "ingredient": "powdered sugar for dusting"
+    }
+  ],
+  "instructions": [
+    "In a small bowl, dissolve the active dry yeast in warm water and let it sit for 5-10 minutes until foamy.",
+    "In a large mixing bowl, combine the flour, granulated sugar, eggs, and melted vegetable shortening.",
+    "Add the dissolved yeast mixture to the dry ingredients and mix until a soft, slightly sticky dough forms. The dough should be rather soft.",
+    "Cover the bowl with a clean kitchen towel or plastic wrap and let the dough rise in a warm place for 4 hours, or until it has doubled in size.",
+    "Heat about 2-3 inches of vegetable oil in a large heavy-bottomed pot or deep fryer over low to medium-low heat.",
+    "Carefully drop spoonfuls of the risen dough into the hot oil, ensuring not to overcrowd the pot.",
+    "Fry the crespelle for 3-5 minutes per side, or until golden brown and cooked through. Maintain a low heat to prevent them from browning too quickly and remaining raw inside.",
+    "Remove the fried crespelle with a slotted spoon and place them on a plate lined with paper towels to drain excess oil.",
+    "Serve warm, optionally dusted with powdered sugar."
+  ],
+  "italian_transcription": "Crespelle\nSe no restano crudi.\n4 tazze di farina (un piatto pieno)\n3 quarti di tazza di zucchero\n3 uova\n2 cucchiai di Crisco (senza)\n1 busta di lievito (squagliato)\nSi squaglia in 3/4 cup di acqua.\nSi mettono 4 ore per allievitare.\nParti piuttosto molli.",
+  "english_translation": "Crespelle\nOtherwise they remain raw.\n4 cups of flour (a full plate)\n3/4 cup of sugar\n3 eggs\n2 tablespoons of Crisco (without)\n1 packet of yeast (dissolved)\nIt dissolves in 3/4 cup of water.\nThey are left for 4 hours to rise.\nRather soft parts.",
+  "nonna_notes": "Nonna always said the dough should be 'parti piuttosto molli' (rather soft parts). And remember, 'Se no restano crudi' – if the oil isn't low enough, they'll stay raw inside!",
+  "original_text": "Crespelle\n(Fry in deep oil, with low\nlow heat\nSe no restano crudi\n3 punti di farina (3 piatti pieni non\n2 tazze di zucchero incabulati\n4 uova\nmezza tazza di Crisco (senza\n3 1/2 buste di lievito (squagliate\nSi squaglia in 1/2 tazza\nparti piuttosto molli\nSi riempie la teglia d'acqua\ndelle lasagne\n\nFare un piatto di\nvogliono fare poche cose\n4 tazze di farina (un piatto pieno)\n3 quarti di tazza di zucchero\n3 uova\n2 cucchiai di Crisco (senza\n1 busta di lievito (squagliato\nsi squaglia in 3/4 cup di\nd'acqua\nSi mettono\n4 ore per allievitare"
+}

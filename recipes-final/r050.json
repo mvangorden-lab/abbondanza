@@ -1,0 +1,50 @@
+{
+  "recipe_id": "r050",
+  "original_title": "L'gule",
+  "english_title": "Nonna's L'gule Sweet Bread",
+  "description": "A traditional Italian sweet bread, rich and soft, perfect for sharing with family. This recipe yields a large, comforting loaf with a hint of sweetness.",
+  "category": "cakes",
+  "servings": "2 large loaves (approx. 16 servings)",
+  "prep_time": "1 hour",
+  "cook_time": "30 minutes",
+  "ingredients": [
+    {
+      "amount": "9-10 cups",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "3 cups",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "3 packets (21g total)",
+      "ingredient": "active dry yeast"
+    },
+    {
+      "amount": "9 large",
+      "ingredient": "eggs"
+    },
+    {
+      "amount": "3-4 cups",
+      "ingredient": "warm water (approx. 105-115°F)"
+    },
+    {
+      "amount": "2 tablespoons",
+      "ingredient": "melted Crisco (vegetable shortening)"
+    }
+  ],
+  "instructions": [
+    "In a very large bowl, combine 9-10 cups of flour, 3 cups of sugar, and 3 packets of active dry yeast.",
+    "In a separate bowl, whisk together 9 large eggs, 2 tablespoons of melted Crisco, and 3-4 cups of warm water.",
+    "Gradually add the wet ingredients to the dry ingredients, mixing until a soft, pliable dough forms.",
+    "Turn the dough out onto a lightly floured surface and knead for about 10-15 minutes until smooth and elastic.",
+    "Place the dough in a greased bowl, cover with a clean cloth, and let it rise in a warm place (like a turned-off oven) for approximately 1 hour, or until doubled in size.",
+    "Punch down the dough, shape it into two large loaves or several smaller ones, and place them on baking sheets. Let them rise again on the table for another hour.",
+    "Preheat your oven to 400°F (200°C).",
+    "Place the loaves in the preheated oven, immediately reduce the temperature to 350°F (175°C), and bake for 30 minutes, or until golden brown and cooked through."
+  ],
+  "italian_transcription": "Un'ora approssimata\nNel forno per crescere\n9 to 10 cups flour\nE un'ora sulla tavola\nL'gule\n(3 punti di farina\n3 piatti pieni\n3 tazze di zucchero\n3 buste di lievito (in\n9 uova\ncups water\n2 cucchiai di Crisco squagliato\nMescolare tutto assieme e impastare; piuttosto molli.\nMettere il forno a 400. Poi scenderlo a 350.\nSi lasciano per mezz'ora.",
+  "english_translation": "Approximately one hour\nIn the oven to rise\n9 to 10 cups flour\nAnd one hour on the table\nL'gule\n(3 'punti' of flour\n3 full plates\n3 cups of sugar\n3 packets of yeast (in\n9 eggs\ncups water\n2 tablespoons melted Crisco\nMix everything together and knead; rather soft.\nSet the oven to 400. Then lower it to 350.\nThey are left for half an hour.",
+  "nonna_notes": "Nonna always said the dough should be 'piuttosto molli' (rather soft) – that's the secret! She also used to measure flour with '3 punti di farina' and '3 piatti pieni' before we had proper measuring cups, so don't worry if it feels like a lot of flour, it's meant to be a big, beautiful bread!",
+  "original_text": "un ora approssimate\nnel forno per crescere 9 to 10\ne un ora sulla tavola cups\nflour\nL'gule\n(3 punti di farina\n3 piatti pieni\n3 tazze di zucchero\n3 buste di lievito (in\n9 uova cups water\n2 cucchiai di crisco squaghato\nMescolare tutto assieme\ne impastare; piuttosto\nmolli.\nMettere il forno a\n400\nPoi scenderlo a 350\nsi lasciano per\nmezza ora"
+}

@@ -1,0 +1,1283 @@
+[
+  {
+    "recipe_id": "r003",
+    "english_title": "Pineapple Cream Cheese Cookies",
+    "category": "cookies",
+    "ingredient_count": 5,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r004",
+    "english_title": "Golden Pineapple Pastries",
+    "category": "pastries",
+    "ingredient_count": 8,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r005",
+    "english_title": "Sicilian Raisin Puffs (Zeppoli alla Siciliana)",
+    "category": "pastries",
+    "ingredient_count": 12,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r006",
+    "english_title": "Nonna's Sweet Fritters",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r007",
+    "english_title": "Rosa's Sgute Cookies",
+    "category": "cookies",
+    "ingredient_count": 5,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r008",
+    "english_title": "Pasticciotta (Italian Custard Pastries)",
+    "category": "pastries",
+    "ingredient_count": 16,
+    "step_count": 21
+  },
+  {
+    "recipe_id": "r009",
+    "english_title": "Nonna's Sour Cream Spritz Cookies",
+    "category": "cookies",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r010",
+    "english_title": "Classic Sour Cream Press Cookies",
+    "category": "cookies",
+    "ingredient_count": 9,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r011",
+    "english_title": "Pineapple Cookies",
+    "category": "cakes",
+    "ingredient_count": 13,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r012",
+    "english_title": "Polish Chruściki (Angel Wings Pastry)",
+    "category": "pastries",
+    "ingredient_count": 9,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r013",
+    "english_title": "Classic Chocolate Chip Cookies",
+    "category": "cookies",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r014",
+    "english_title": "Crispelle (Sweet Fried Dough)",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r015",
+    "english_title": "Nonna's Simple Fried Dough",
+    "category": "cakes",
+    "ingredient_count": 7,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r016",
+    "english_title": "Crispelle (Italian Sweet Fried Dough)",
+    "category": "pastries",
+    "ingredient_count": 8,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r017",
+    "english_title": "Nonna's Simple Sweet Yeast Dough",
+    "category": "pastries",
+    "ingredient_count": 6,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r018",
+    "english_title": "Classic Snowball Cookies",
+    "category": "cookies",
+    "ingredient_count": 7,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r019",
+    "english_title": "Bon Bon Cookies",
+    "category": "cookies",
+    "ingredient_count": 5,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r020",
+    "english_title": "Rosette's Pineapple Half-Moon Cookies",
+    "category": "cookies",
+    "ingredient_count": 8,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r021",
+    "english_title": "Lemon Pie",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r022",
+    "english_title": "Puffed Marmalade Sweet Rolls",
+    "category": "pastries",
+    "ingredient_count": 14,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r023",
+    "english_title": "Cream Cheese Pecan Tassies",
+    "category": "cookies",
+    "ingredient_count": 9,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r024",
+    "english_title": "Whisky Balls",
+    "category": "cookies",
+    "ingredient_count": 7,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r025",
+    "english_title": "Twice-Baked Anise Cookies",
+    "category": "cookies",
+    "ingredient_count": 9,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r026",
+    "english_title": "Classic Easy Chocolate Cake",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r027",
+    "english_title": "Classic Rich Chocolate Cake with Uncooked Chocolate Frosting",
+    "category": "cakes",
+    "ingredient_count": 18,
+    "step_count": 17
+  },
+  {
+    "recipe_id": "r028",
+    "english_title": "Banana Chip Muffins",
+    "category": "breads",
+    "ingredient_count": 10,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r029",
+    "english_title": "Classic Cocoa Muffins",
+    "category": "pastries",
+    "ingredient_count": 8,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r030",
+    "english_title": "Orange Cookies from Palina's Cousin",
+    "category": "cookies",
+    "ingredient_count": 9,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r031",
+    "english_title": "Aida's Mini Cheesecakes",
+    "category": "cakes",
+    "ingredient_count": 5,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r032",
+    "english_title": "Strawberry Cream Chiffon Cake",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r033",
+    "english_title": "Old-Fashioned Raisin Biscuits",
+    "category": "breads",
+    "ingredient_count": 9,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r034",
+    "english_title": "Grandma's Classic Apple Pie with Flaky Crust",
+    "category": "pies",
+    "ingredient_count": 12,
+    "step_count": 16
+  },
+  {
+    "recipe_id": "r035",
+    "english_title": "Classic Gingersnap Cookies",
+    "category": "cookies",
+    "ingredient_count": 8,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r036",
+    "english_title": "Homemade Cannoli Shells",
+    "category": "pastries",
+    "ingredient_count": 8,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r037",
+    "english_title": "Orange Bonbon Layer Cake with Bourbon Chocolate Frosting",
+    "category": "cakes",
+    "ingredient_count": 21,
+    "step_count": 20
+  },
+  {
+    "recipe_id": "r038",
+    "english_title": "Classic Semi-Sweet Chocolate Frosting",
+    "category": "cakes",
+    "ingredient_count": 4,
+    "step_count": 4
+  },
+  {
+    "recipe_id": "r039",
+    "english_title": "Ricotta and Rice Cake",
+    "category": "cakes",
+    "ingredient_count": 5,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r040",
+    "english_title": "Classic Jewish Apple Cake",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r041",
+    "english_title": "Ricotta and Rice Cake",
+    "category": "cakes",
+    "ingredient_count": 6,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r042",
+    "english_title": "Quick Mix Pound Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r043",
+    "english_title": "Nonna's Frozen Banana Cake",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r044",
+    "english_title": "Nonna's Simple Vanilla Bundt Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r045",
+    "english_title": "Nonna's Golden Crust Cheesecake with Sour Cream",
+    "category": "cakes",
+    "ingredient_count": 15,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r046",
+    "english_title": "Classic Jelly Roll Sponge Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r047",
+    "english_title": "Classic Rolled Cake with Jelly",
+    "category": "cakes",
+    "ingredient_count": 3,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r048",
+    "english_title": "Classic Italian Trifle",
+    "category": "other",
+    "ingredient_count": 10,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r049",
+    "english_title": "Crispelle (Italian Fried Dough)",
+    "category": "pastries",
+    "ingredient_count": 16,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r050",
+    "english_title": "Nonna's L'gule Sweet Bread",
+    "category": "cakes",
+    "ingredient_count": 6,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r051",
+    "english_title": "Classic Family Cream Cheese Cake",
+    "category": "cakes",
+    "ingredient_count": 15,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r052",
+    "english_title": "Ricotta Cake (Fialone)",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r053",
+    "english_title": "Classic 1-2-3-4 Butter Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r054",
+    "english_title": "Classic Chocolate Chip Cookies",
+    "category": "cookies",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r055",
+    "english_title": "Grandma's Yum Yum Cake",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r056",
+    "english_title": "Brown Sugar Walnut Cookies",
+    "category": "cookies",
+    "ingredient_count": 6,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r057",
+    "english_title": "Stuffed Pizza Loaf with Pepperoni and Cheese",
+    "category": "savory",
+    "ingredient_count": 5,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r058",
+    "english_title": "Apple, Raisin, or Blueberry Muffins",
+    "category": "breads",
+    "ingredient_count": 11,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r059",
+    "english_title": "Crespelle",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r060",
+    "english_title": "Sweet Fried Bowknots (Farfalette Dolci)",
+    "category": "pastries",
+    "ingredient_count": 8,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r061",
+    "english_title": "Classic Italian Taralles Cookies with Farfalette Variation",
+    "category": "cookies",
+    "ingredient_count": 10,
+    "step_count": 19
+  },
+  {
+    "recipe_id": "r062",
+    "english_title": "Classic Zest Sponge Cake",
+    "category": "cakes",
+    "ingredient_count": 4,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r063",
+    "english_title": "Lemon Butter Snow Bars",
+    "category": "cookies",
+    "ingredient_count": 8,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r064",
+    "english_title": "Acida's Crustless Coconut Pie",
+    "category": "pies",
+    "ingredient_count": 7,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r065",
+    "english_title": "Classic Lemon Sponge Pie",
+    "category": "pies",
+    "ingredient_count": 9,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r066",
+    "english_title": "Classic Amaretti Cookies (Version 1)",
+    "category": "cookies",
+    "ingredient_count": 3,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r067",
+    "english_title": "Traditional Easter Bread with Anise and White Wine",
+    "category": "breads",
+    "ingredient_count": 10,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r068",
+    "english_title": "Ester's Sweet White Wine Bread",
+    "category": "breads",
+    "ingredient_count": 12,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r069",
+    "english_title": "Sguite (Baked Sweet Dough)",
+    "category": "pastries",
+    "ingredient_count": 6,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r070",
+    "english_title": "Sgute (Italian Sweet Buns)",
+    "category": "pastries",
+    "ingredient_count": 7,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r071",
+    "english_title": "Classic Amaretti Cookies",
+    "category": "cookies",
+    "ingredient_count": 6,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r072",
+    "english_title": "Lina's Simple Baked Cherries",
+    "category": "other",
+    "ingredient_count": 2,
+    "step_count": 5
+  },
+  {
+    "recipe_id": "r073",
+    "english_title": "Traditional Italian Easter Bread",
+    "category": "breads",
+    "ingredient_count": 7,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r074",
+    "english_title": "Braided Easter Egg Bread Rings",
+    "category": "breads",
+    "ingredient_count": 3,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r075",
+    "english_title": "Traditional Italian Easter Bread (Spianate)",
+    "category": "breads",
+    "ingredient_count": 7,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r076",
+    "english_title": "Spianata Sweet Anise Loaves",
+    "category": "breads",
+    "ingredient_count": 7,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r077",
+    "english_title": "Classic Amaretti Cookies",
+    "category": "cookies",
+    "ingredient_count": 4,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r078",
+    "english_title": "Clover Cookies",
+    "category": "cookies",
+    "ingredient_count": 2,
+    "step_count": 5
+  },
+  {
+    "recipe_id": "r079",
+    "english_title": "Traditional Easter Bread",
+    "category": "breads",
+    "ingredient_count": 7,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r080",
+    "english_title": "Italian Nut Balls (Thumbprint Cookies)",
+    "category": "cookies",
+    "ingredient_count": 10,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r081",
+    "english_title": "Nonna's Classic Butter Cookies",
+    "category": "cakes",
+    "ingredient_count": 6,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r082",
+    "english_title": "Elvira's Crispy Chocolate Chip Meringue Cookies",
+    "category": "cookies",
+    "ingredient_count": 5,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r083",
+    "english_title": "St. Martin's Fig and Nut Filled Pastries (Lima Style)",
+    "category": "pastries",
+    "ingredient_count": 10,
+    "step_count": 4
+  },
+  {
+    "recipe_id": "r084",
+    "english_title": "San Martini Sweet Filling",
+    "category": "pastries",
+    "ingredient_count": 4,
+    "step_count": 5
+  },
+  {
+    "recipe_id": "r085",
+    "english_title": "Italian Nut Balls with Grape Jelly",
+    "category": "cookies",
+    "ingredient_count": 10,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r086",
+    "english_title": "Brown Sugar Nut Cookies",
+    "category": "cookies",
+    "ingredient_count": 6,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r087",
+    "english_title": "Pecan Snowball Cookies",
+    "category": "cookies",
+    "ingredient_count": 7,
+    "step_count": 5
+  },
+  {
+    "recipe_id": "r088",
+    "english_title": "Lina's Saint Martin's Day Cookies",
+    "category": "cookies",
+    "ingredient_count": 8,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r089",
+    "english_title": "Lina's Italian Filled Cookies",
+    "category": "cookies",
+    "ingredient_count": 9,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r090",
+    "english_title": "Simple Apple Butter Bake with Glaze",
+    "category": "other",
+    "ingredient_count": 4,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r091",
+    "english_title": "Cannoli Alla Siciliana (Nika Hazelton's Recipe)",
+    "category": "pastries",
+    "ingredient_count": 8,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r092",
+    "english_title": "Classic Cannoli Shells",
+    "category": "pastries",
+    "ingredient_count": 8,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r093",
+    "english_title": "Chocolate Chip Marble Squares",
+    "category": "cookies",
+    "ingredient_count": 3,
+    "step_count": 4
+  },
+  {
+    "recipe_id": "r094",
+    "english_title": "Marbled Chocolate Swirl Squares",
+    "category": "cookies",
+    "ingredient_count": 3,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r095",
+    "english_title": "Rosa's Moist and Chewy Brownies",
+    "category": "cookies",
+    "ingredient_count": 6,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r096",
+    "english_title": "Classic Italian Cream Puffs (Bignè)",
+    "category": "pastries",
+    "ingredient_count": 5,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r097",
+    "english_title": "Classic Homemade Cream Puffs (Pâte à Choux)",
+    "category": "pastries",
+    "ingredient_count": 5,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r098",
+    "english_title": "Teaspoon Drop Cookies with Filling",
+    "category": "cookies",
+    "ingredient_count": 2,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r099",
+    "english_title": "Classic Rum Chiffon Cake",
+    "category": "cakes",
+    "ingredient_count": 11,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r100",
+    "english_title": "Marble Chiffon Cake",
+    "category": "cakes",
+    "ingredient_count": 14,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r101",
+    "english_title": "Two-Tone Meringue Swirl Cake",
+    "category": "cakes",
+    "ingredient_count": 7,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r102",
+    "english_title": "Classic Pineapple Pound Cake with Crushed Pineapple Glaze",
+    "category": "cakes",
+    "ingredient_count": 12,
+    "step_count": 13
+  },
+  {
+    "recipe_id": "r103",
+    "english_title": "Classic Lemon Meringue Pie",
+    "category": "pies",
+    "ingredient_count": 13,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r104",
+    "english_title": "Nonna's Classic Angel Food Cake",
+    "category": "cakes",
+    "ingredient_count": 6,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r105",
+    "english_title": "Classic Pound Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r106",
+    "english_title": "Arlene's Club Pound Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r107",
+    "english_title": "Classic Jewish Apple Cake",
+    "category": "cakes",
+    "ingredient_count": 7,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r108",
+    "english_title": "Classic Lemon Sponge Cake",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r109",
+    "english_title": "Classic Chiffon Sponge Cake",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r110",
+    "english_title": "Classic Tube Cake",
+    "category": "cakes",
+    "ingredient_count": 2,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r111",
+    "english_title": "Classic Jewish Apple Cake",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r112",
+    "english_title": "Banana Cake",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r113",
+    "english_title": "Tube Casserole",
+    "category": "savory",
+    "ingredient_count": 10,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r114",
+    "english_title": "Strawberry Cream Chiffon Cake",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r115",
+    "english_title": "Nonna's Simple Strawberry Cream",
+    "category": "other",
+    "ingredient_count": 3,
+    "step_count": 5
+  },
+  {
+    "recipe_id": "r116",
+    "english_title": "Classic Pineapple Upside-Down Cake",
+    "category": "cakes",
+    "ingredient_count": 12,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r117",
+    "english_title": "Classic Cream Puffs",
+    "category": "pastries",
+    "ingredient_count": 6,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r118",
+    "english_title": "Mia's Mini Cupcakes",
+    "category": "cakes",
+    "ingredient_count": 14,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r119",
+    "english_title": "Lemon Sponge Cake",
+    "category": "cakes",
+    "ingredient_count": 11,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r120",
+    "english_title": "Classic Strawberry Shortcake",
+    "category": "cakes",
+    "ingredient_count": 11,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r121",
+    "english_title": "Nonna's Classic Upside-Down Pineapple Cake",
+    "category": "cakes",
+    "ingredient_count": 12,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r122",
+    "english_title": "Light Pineapple Cake with Brown Sugar",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r123",
+    "english_title": "Aida's Impossible Coconut Pie",
+    "category": "pies",
+    "ingredient_count": 7,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r124",
+    "english_title": "Maryann's Sweet Pie Pastry Shell with Fig and Pear Filling",
+    "category": "pies",
+    "ingredient_count": 14,
+    "step_count": 15
+  },
+  {
+    "recipe_id": "r125",
+    "english_title": "Nonna's Amaretti Chocolate Chip Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r126",
+    "english_title": "The Best Family Crust Cheesecake",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 13
+  },
+  {
+    "recipe_id": "r127",
+    "english_title": "Classic Family Crust Cheesecake",
+    "category": "cakes",
+    "ingredient_count": 14,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r128",
+    "english_title": "Jennie Malaspina's Light Cheesecake",
+    "category": "cakes",
+    "ingredient_count": 3,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r129",
+    "english_title": "Mia's Rolled Cake",
+    "category": "cakes",
+    "ingredient_count": 3,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r130",
+    "english_title": "Classic Cream Cheese Cake",
+    "category": "cakes",
+    "ingredient_count": 5,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r131",
+    "english_title": "Mini Cheese Cupcakes with Vanilla Wafer Crust",
+    "category": "savory",
+    "ingredient_count": 2,
+    "step_count": 5
+  },
+  {
+    "recipe_id": "r132",
+    "english_title": "Pineapple Cheesecake Crust",
+    "category": "pastries",
+    "ingredient_count": 5,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r133",
+    "english_title": "Nonna's Pineapple Ricotta Pie",
+    "category": "pies",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r134",
+    "english_title": "Classic 7-Up Pound Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r135",
+    "english_title": "Classic 7UP Pound Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r136",
+    "english_title": "Blueberry-Lemon Tiramisù",
+    "category": "pastries",
+    "ingredient_count": 7,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r137",
+    "english_title": "Classic Torrone (Nougat)",
+    "category": "other",
+    "ingredient_count": 3,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r138",
+    "english_title": "Torrone",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r139",
+    "english_title": "Hershey's Classic Microwave Fudge Collection",
+    "category": "other",
+    "ingredient_count": 6,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r140",
+    "english_title": "Quick Microwave Chocolate Cake with Easy Cocoa Frosting",
+    "category": "cakes",
+    "ingredient_count": 15,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r141",
+    "english_title": "Family Chocolate Desserts Collection",
+    "category": "other",
+    "ingredient_count": 23,
+    "step_count": 20
+  },
+  {
+    "recipe_id": "r142",
+    "english_title": "Hershey's Great American Chocolate Chip Cookies",
+    "category": "cookies",
+    "ingredient_count": 10,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r143",
+    "english_title": "Decadent Amaretto-Chocolate Soufflé",
+    "category": "pastries",
+    "ingredient_count": 12,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r144",
+    "english_title": "Zuppa Inglese (Italian Trifle Cake)",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r145",
+    "english_title": "Panettone",
+    "category": "cakes",
+    "ingredient_count": 13,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r146",
+    "english_title": "Pearl Young's Creamy Rice Pudding",
+    "category": "other",
+    "ingredient_count": 11,
+    "step_count": 5
+  },
+  {
+    "recipe_id": "r147",
+    "english_title": "Cranberry-Orange Cheesecake",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 3
+  },
+  {
+    "recipe_id": "r148",
+    "english_title": "Classic Baked Rice Pudding with Raisins and Lemon",
+    "category": "other",
+    "ingredient_count": 9,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r149",
+    "english_title": "Rapidmix Panettone: An Easy Christmas Bread",
+    "category": "breads",
+    "ingredient_count": 14,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r150",
+    "english_title": "Classic Banana Bread with Walnuts and Raisins",
+    "category": "breads",
+    "ingredient_count": 9,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r151",
+    "english_title": "Classic Banana Nut Bread",
+    "category": "breads",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r152",
+    "english_title": "Classic Family Jelly Roll Cake",
+    "category": "cakes",
+    "ingredient_count": 9,
+    "step_count": 13
+  },
+  {
+    "recipe_id": "r154",
+    "english_title": "Heavenly Cranberry Bread with Cream Cheese Swirl",
+    "category": "breads",
+    "ingredient_count": 8,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r155",
+    "english_title": "Orange & Cream Cheese Swirl Bread",
+    "category": "pastries",
+    "ingredient_count": 9,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r156",
+    "english_title": "Classic Cinnamon Buns",
+    "category": "pastries",
+    "ingredient_count": 9,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r157",
+    "english_title": "Cinnamon and Pecan Buns",
+    "category": "cakes",
+    "ingredient_count": 13,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r158",
+    "english_title": "Fluffy Sour Cream Rolls",
+    "category": "pastries",
+    "ingredient_count": 10,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r159",
+    "english_title": "Sour Cream Twists",
+    "category": "pastries",
+    "ingredient_count": 11,
+    "step_count": 11
+  },
+  {
+    "recipe_id": "r160",
+    "english_title": "Cinnamon Sugar Butter Twists with Creamy Glaze",
+    "category": "pastries",
+    "ingredient_count": 8,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r161",
+    "english_title": "Nonna's Potato Crescent Rolls",
+    "category": "pastries",
+    "ingredient_count": 9,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r162",
+    "english_title": "Classic English Muffins",
+    "category": "breads",
+    "ingredient_count": 9,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r163",
+    "english_title": "Classic Baking Powder Biscuits",
+    "category": "breads",
+    "ingredient_count": 5,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r164",
+    "english_title": "Biscottelli with Taralli Polio",
+    "category": "savory",
+    "ingredient_count": 6,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r165",
+    "english_title": "Paralle or Biscottelli with Olive Oil (Seuppa Family Recipe)",
+    "category": "cookies",
+    "ingredient_count": 6,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r166",
+    "english_title": "Classic Fettuccine Alfredo",
+    "category": "savory",
+    "ingredient_count": 7,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r167",
+    "english_title": "Simple Potato Gnocchi",
+    "category": "savory",
+    "ingredient_count": 5,
+    "step_count": 6
+  },
+  {
+    "recipe_id": "r168",
+    "english_title": "Chicken Sorrento",
+    "category": "savory",
+    "ingredient_count": 12,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r169",
+    "english_title": "Skillet Chicken with Tomato and Cheese",
+    "category": "savory",
+    "ingredient_count": 9,
+    "step_count": 9
+  },
+  {
+    "recipe_id": "r170",
+    "english_title": "Traditional Panettone",
+    "category": "breads",
+    "ingredient_count": 13,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r171",
+    "english_title": "Butterscotch Pecan Rolls",
+    "category": "pastries",
+    "ingredient_count": 14,
+    "step_count": 14
+  },
+  {
+    "recipe_id": "r172",
+    "english_title": "Nonna's Simple Bread Loaf",
+    "category": "breads",
+    "ingredient_count": 6,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r173",
+    "english_title": "Fast Angles Rustic Loaf",
+    "category": "breads",
+    "ingredient_count": 7,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r174",
+    "english_title": "Taralle (Lina di Valentino's Recipe)",
+    "category": "cakes",
+    "ingredient_count": 6,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r175",
+    "english_title": "Classic Pignoli Cookies",
+    "category": "cookies",
+    "ingredient_count": 7,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r176",
+    "english_title": "Decadent Triple Chocolate Bundt Cake",
+    "category": "cakes",
+    "ingredient_count": 8,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r177",
+    "english_title": "Classic Tres Leches Cake",
+    "category": "cakes",
+    "ingredient_count": 11,
+    "step_count": 10
+  },
+  {
+    "recipe_id": "r178",
+    "english_title": "One-Pan Mexican Roasted Chicken or Fish",
+    "category": "savory",
+    "ingredient_count": 18,
+    "step_count": 4
+  },
+  {
+    "recipe_id": "r179",
+    "english_title": "John and Rachael's Spiked Apple Cider",
+    "category": "other",
+    "ingredient_count": 6,
+    "step_count": 4
+  },
+  {
+    "recipe_id": "r180",
+    "english_title": "Simon Pearce's Vermont Cheddar Soup (Half Batch)",
+    "category": "savory",
+    "ingredient_count": 14,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r181",
+    "english_title": "Creamy Coconut Rice with Shrimp and Corn",
+    "category": "savory",
+    "ingredient_count": 11,
+    "step_count": 4
+  },
+  {
+    "recipe_id": "r182",
+    "english_title": "Classic Southern Crab Cakes",
+    "category": "savory",
+    "ingredient_count": 12,
+    "step_count": 7
+  },
+  {
+    "recipe_id": "r183",
+    "english_title": "Nonna's Arancini (Fried Rice Balls)",
+    "category": "savory",
+    "ingredient_count": 14,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r184",
+    "english_title": "Spicy Cranberry Orange Mold",
+    "category": "cakes",
+    "ingredient_count": 10,
+    "step_count": 8
+  },
+  {
+    "recipe_id": "r185",
+    "english_title": "Classic Italian Tiramisù",
+    "category": "cakes",
+    "ingredient_count": 7,
+    "step_count": 12
+  },
+  {
+    "recipe_id": "r186",
+    "english_title": "Betty's Easy Key Lime Coconut Angel Cake",
+    "category": "cakes",
+    "ingredient_count": 7,
+    "step_count": 4
+  }
+]

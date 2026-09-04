@@ -1,0 +1,60 @@
+{
+  "recipe_id": "r138",
+  "original_title": "Torrone",
+  "english_title": "Torrone",
+  "description": "A classic Italian nougat confection, traditionally enjoyed during holidays. This recipe features crunchy roasted almonds suspended in a sweet, chewy honey and sugar base.",
+  "category": "cakes",
+  "servings": "1 lb (approx. 20 pieces)",
+  "prep_time": "20 minutes",
+  "cook_time": "60 minutes",
+  "ingredients": [
+    {
+      "amount": "2 cups",
+      "ingredient": "blanched almonds, roasted"
+    },
+    {
+      "amount": "1 cup",
+      "ingredient": "honey"
+    },
+    {
+      "amount": "1 cup",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "1/4 cup",
+      "ingredient": "water"
+    },
+    {
+      "amount": "2 large",
+      "ingredient": "egg whites"
+    },
+    {
+      "amount": "1/2 teaspoon",
+      "ingredient": "vanilla extract"
+    },
+    {
+      "amount": "Pinch",
+      "ingredient": "salt"
+    },
+    {
+      "amount": "2 sheets",
+      "ingredient": "edible wafer paper (optional)"
+    }
+  ],
+  "instructions": [
+    "If almonds are not already roasted, spread them on a baking sheet and roast at 300°F (150°C) for 10-15 minutes until fragrant and lightly golden. Keep warm.",
+    "In a heavy-bottomed saucepan, combine honey, sugar, and water. Cook over medium heat, stirring until sugar dissolves, then bring to a boil without stirring until it reaches 290°F (143°C) on a candy thermometer.",
+    "While the syrup cooks, in a very clean, dry bowl, beat egg whites with a pinch of salt until stiff peaks form.",
+    "Once the syrup reaches temperature, slowly and carefully pour a thin stream of the hot syrup into the whipped egg whites while continuously beating on high speed. Continue beating until the mixture is very thick, glossy, and holds its shape, about 10-15 minutes.",
+    "Gently fold in the warm roasted almonds and vanilla extract until evenly distributed.",
+    "Line an 8x8 inch (20x20 cm) pan with edible wafer paper, if using, or parchment paper.",
+    "Quickly spread the torrone mixture evenly into the prepared pan, pressing down firmly with an oiled spatula or a piece of parchment paper to compact it.",
+    "If using, place another sheet of wafer paper on top and press gently. Let the torrone cool completely at room temperature for several hours, or overnight, until firm.",
+    "Once firm, carefully remove from the pan and cut into desired shapes (bars, squares, or small pieces) using a sharp, oiled knife.",
+    "Store in an airtight container at room temperature."
+  ],
+  "italian_transcription": "Torrone una busta di Mandorli blanched arrostite,",
+  "english_translation": "Torrone a bag of blanched roasted almonds,",
+  "nonna_notes": "Ah, Torrone! This is a special treat, my dear. Nonna always made sure we had plenty for Christmas. The secret is to have patience with the syrup and to fold in the almonds with love. And remember, warm almonds are key for a good mix!",
+  "original_text": "Torrone\nuna busta di Mandorli blanched\narrostite,"
+}

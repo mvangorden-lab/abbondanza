@@ -1,0 +1,66 @@
+{
+  "recipe_id": "r144",
+  "original_title": "Zuppa Inglese",
+  "english_title": "Zuppa Inglese (Italian Trifle Cake)",
+  "description": "A classic Italian layered dessert featuring liqueur-soaked ladyfingers or sponge cake, alternating with rich vanilla and chocolate custards. Perfect for special occasions or a delightful treat.",
+  "category": "cakes",
+  "servings": "12",
+  "prep_time": "45 minutes",
+  "cook_time": "15 minutes",
+  "ingredients": [
+    {
+      "amount": "4 packages",
+      "ingredient": "Ladyfingers (or 1 large sponge cake)"
+    },
+    {
+      "amount": "2 small cups",
+      "ingredient": "strong brewed coffee (espresso)"
+    },
+    {
+      "amount": "1/2 cup",
+      "ingredient": "Vermouth (or other liqueur like Alchermes, Rum, or Brandy)"
+    },
+    {
+      "amount": "1 cup",
+      "ingredient": "brewed tea (optional, or replace with more coffee/liqueur)"
+    },
+    {
+      "amount": "3 large",
+      "ingredient": "egg yolks"
+    },
+    {
+      "amount": "1 large",
+      "ingredient": "whole egg"
+    },
+    {
+      "amount": "4 tablespoons",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "3 cups",
+      "ingredient": "whole milk"
+    },
+    {
+      "amount": "3 tablespoons",
+      "ingredient": "granulated sugar"
+    },
+    {
+      "amount": "3 tablespoons",
+      "ingredient": "unsweetened cocoa powder (use 5 tbsp if using sweetened cocoa)"
+    }
+  ],
+  "instructions": [
+    "Prepare the soaking liquid: In a shallow dish, combine the brewed coffee, vermouth, and tea. Set aside.",
+    "Prepare the custard: In a medium saucepan, whisk together the egg yolks, whole egg, sugar, and flour until smooth. Gradually whisk in the milk until well combined.",
+    "Cook the custard: Place the saucepan over medium heat and cook, stirring constantly, until the custard thickens to a pudding-like consistency. Remove from heat.",
+    "Divide the custard: Divide the custard into two equal portions. To one portion, whisk in the cocoa powder until fully incorporated and smooth.",
+    "Assemble the cake: Dip ladyfingers (or slices of sponge cake) briefly into the soaking liquid, ensuring they are moist but not soggy. Line the bottom of a trifle dish or serving bowl with a layer of soaked ladyfingers.",
+    "Layer the cake: Spread the plain custard over the first layer of soaked ladyfingers. Add another layer of soaked ladyfingers, then spread the chocolate custard over them.",
+    "Repeat layers as desired, ending with a custard layer on top.",
+    "Chill: Cover the trifle dish and refrigerate for at least 4 hours, or preferably overnight, to allow the flavors to meld and the cake to set before serving."
+  ],
+  "italian_transcription": "Biscotti Lovli (oppure come i Lady finger)\nZuppa Inglese (o qualcosa di simile) cake (oppure Sponge)\n\n4 pacchi di biscotti (oppure sponge)\n2 tazzine di caffè\n1/2 quarto di Vermut\nUna tazza di tè\n\nCrema:\n3 uova (1 tuorlo)\n4 cucchiai di farina da tavola\n3/4 di latte (3 quarti)\n3 cucchiai di zucchero\n5 cucchiai di cacao (da tavola)\nSe è cacao amaro, 3 cucchiai",
+  "english_translation": "Lovli Biscuits (or like Ladyfingers)\nZuppa Inglese (or something similar) cake (or Sponge)\n\n4 packages of biscuits (or sponge cake)\n2 small cups of coffee\n1/2 quarter of Vermouth\nOne cup of tea\n\nCream:\n3 eggs (1 yolk)\n4 tablespoons of all-purpose flour\n3/4 of milk (3 quarters)\n3 tablespoons of sugar\n5 tablespoons of cocoa (table cocoa)\nIf it's bitter cocoa, 3 tablespoons",
+  "nonna_notes": "Nonna says: 'Biscotti Lovli' are just like ladyfingers, or use a nice sponge cake if you have it! And for the cocoa, if it's the good bitter kind, use 3 spoons, but if it's the sweeter 'table cocoa', use 5. Don't be afraid to adjust to your taste!",
+  "original_text": "(Biscotti Lovli (oppure come i Lady finger)\nZuppa Inglese (o qualcosa di simile) cake (oppure Sponge)\n\n4 PACCHI DI BISCOTTI (oppure Sponge)\n2 TAZZINE DI CAFFÈ\n1/2 QUARTO DI VERMUT\nUNA TAZZA DI TE\n\nCREMA:\n3 UOVA (1 TUORLO)\n4 CUCCHIAI DI FARINA da tavola\n3/4 DI LATTE (3 quarti)\n3 CUCCHIAI DI ZUCCHERO\n5 \" DI CACAO (D. TAVOLA)\nSe è cacao amaro 3 cucchiai"
+}

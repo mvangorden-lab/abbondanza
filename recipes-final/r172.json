@@ -1,0 +1,50 @@
+{
+  "recipe_id": "r172",
+  "original_title": "Untitled",
+  "english_title": "Nonna's Simple Bread Loaf",
+  "description": "A classic, no-fuss recipe for a homemade bread loaf, perfect for beginners or a comforting staple. This recipe emphasizes the importance of proper rising times for a light and airy texture.",
+  "category": "breads",
+  "servings": "1 loaf",
+  "prep_time": "20 minutes active, plus 3 hours rising",
+  "cook_time": "30-40 minutes",
+  "ingredients": [
+    {
+      "amount": "3 cups",
+      "ingredient": "all-purpose flour"
+    },
+    {
+      "amount": "1 cup",
+      "ingredient": "warm water (105-115°F)"
+    },
+    {
+      "amount": "2 teaspoons",
+      "ingredient": "active dry yeast"
+    },
+    {
+      "amount": "1 teaspoon",
+      "ingredient": "salt"
+    },
+    {
+      "amount": "1 tablespoon",
+      "ingredient": "sugar"
+    },
+    {
+      "amount": "1 tablespoon",
+      "ingredient": "olive oil, plus more for greasing"
+    }
+  ],
+  "instructions": [
+    "In a large bowl, dissolve yeast and sugar in warm water. Let sit for 5 minutes until foamy.",
+    "Stir in flour and salt until a shaggy dough forms. Turn out onto a lightly floured surface and knead for 8-10 minutes until smooth and elastic.",
+    "Lightly grease a clean bowl with olive oil. Place the dough in the bowl, turning once to coat. Cover with a clean kitchen towel and let rise in a warm place for 1 hour, or until doubled in size.",
+    "Gently punch down the dough to release the air. Reshape into a ball, cover, and let rise for another hour.",
+    "Punch down the dough again. Shape it into a loaf and place it in a greased loaf pan (or on a greased cookie sheet for a free-form loaf).",
+    "Cover the pan and let the dough rise for a final hour, or until it has nearly doubled again and looks puffy.",
+    "Preheat your oven to 425°F (220°C).",
+    "Bake for 30-40 minutes, or until the crust is golden brown and the loaf sounds hollow when tapped on the bottom."
+  ],
+  "italian_transcription": "",
+  "english_translation": "",
+  "nonna_notes": "This recipe is all about patience, just like Nonna always said! Don't rush those rises, that's where the magic happens. And don't worry about the '¢' for temperature, it just means 425 degrees Fahrenheit, an old-fashioned way of writing it down.",
+  "original_text": "~~grease~~\ngrease pan\nlet rise one\nhour then\npunch down\nthen another\nhour, punch\ndown, then\nPut in loaf pan\nor. ~~cookie sheet~~\nlet rise an hour\nBake at ¢ 425--"
+}
