@@ -22,6 +22,12 @@ function ensureAuthenticatedPage() {
         if (greeting && data.displayName) {
           greeting.textContent = `Ciao, ${data.displayName}!`;
         }
+        // Show admin button for admin users
+        const adminBtn = document.getElementById('adminBtn');
+        if (adminBtn && data.role === 'admin') {
+          adminBtn.style.display = '';
+          adminBtn.addEventListener('click', toggleAdminPanel);
+        }
       })
       .catch(() => {
         window.location.href = '/';

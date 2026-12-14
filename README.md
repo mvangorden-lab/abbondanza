@@ -1,15 +1,16 @@
-# 🍝 Abbondanza — La Cucina di Famiglia
+# 🍝 Family Cookbook — Nonna's Kitchen
 
 > *"Mangia bene, ridi spesso, ama molto."*
 
-**Abbondanza** preserves and shares a family's collection of Italian-American recipes — scanned from handwritten cards, transcribed by AI, and served in a beautiful web cookbook with a built-in AI cooking assistant, Nonna Forno 👵.
+A web app to preserve and share your family's recipes. Browse recipes, view scanned cards, and chat with Nonna about cooking — all in a beautiful, self-hosted cookbook.
 
 ## ✨ Features
 
-- **📖 Family Recipe Browser** — Browse 180+ authentic Italian-American recipes with search, category filters, and expandable recipe cards
-- **🖼️ Original Scan Viewer** — Every recipe includes photos of the original handwritten cards
-- **🤖 Nonna Forno AI Chat** — Ask about recipes, ingredients, substitutions, or cooking techniques
-- **👨‍👩‍👧‍👧 Family Accounts** — Multiple family member profiles with role-based access
+- **📖 Recipe Browser** — Browse, search, and filter recipes by category
+- **🖼️ Recipe Images** — Upload and view photos of original handwritten cards
+- **🤖 Nonna AI Chat** — Ask about recipes, ingredients, substitutions, or cooking techniques (works in mock mode or with an AI backend)
+- **🔧 Recipe Management** — Import your family recipes from a JSON file, add them individually, or delete them
+- **👨‍👩‍👧‍👧 Family Accounts** — Role-based access with admin capabilities
 - **🔒 Secure Auth** — bcrypt passwords, session cookies, rate limiting
 - **🌐 Self-Hosted** — Simple Express.js app, deploy anywhere
 
@@ -34,21 +35,45 @@ Open **http://localhost:3087** and log in with:
 | `famiglia` | `abbondanza2024` | Admin |
 | `nonna` | `cucina` | Admin |
 
-*(Change these passwords before deploying!)*
+> ⚠️ **Change these passwords before deploying!** Generate new bcrypt hashes and update `data/users.json`.
+
+### Import Your Family Recipes
+
+1. Log in as an admin user (famiglia or nonna)
+2. Click the **Admin** button in the top bar
+3. Go to the **Import** tab
+4. Drag and drop (or browse for) a JSON file with your recipes
+
+The JSON format should be an array of recipe objects:
+
+```json
+[
+  {
+    "title": "Grandma's Cookies",
+    "category": "cookies",
+    "description": "A family favorite...",
+    "servings": "24 cookies",
+    "prep_time": "15 minutes",
+    "cook_time": "10 minutes",
+    "ingredients": ["2 cups flour", "1 cup sugar"],
+    "instructions": ["Preheat oven to 350°F", "Mix ingredients..."],
+    "nonna_notes": "Secret: add a pinch of cinnamon"
+  }
+]
+```
+
+> 💡 **Tip:** Upload a photo of each recipe card by clicking the **📋** button next to a recipe in the Admin panel, then use the image upload feature (coming soon).
 
 ## 📋 Prerequisites
 
 - **Node.js 18+** (tested with Node 22+)
-- **npm** (comes with Node.js)
+- **npm**
 
-### Optional: Nonna Forno AI Backend
+### Optional: Nonna AI Backend
 
-The AI chat feature works out of the box in **mock mode** (`MOCK_CHAT=true`), which returns helpful cooking advice without any external service.
-
-For the full AI experience, connect the app to an [OpenClaw](https://openclaw.ai) gateway with the Forno agent configured:
+The AI chat works in **mock mode** (`MOCK_CHAT=true`) out of the box with cooking-themed responses. For the full AI experience, connect to an [OpenClaw](https://openclaw.ai) gateway:
 
 ```bash
-# Point to your OpenClaw gateway
 OPENCLAW_BIN=/path/to/openclaw \
 OPENCLAW_AGENT=forno \
 node server.js
@@ -57,33 +82,25 @@ node server.js
 ## 🗂️ Project Structure
 
 ```
-abbondanza/
-├── README.md              ← You are here
+├── README.md
 ├── LICENSE
-├── PROJECT.md             ← Agent project context
 ├── .gitignore
-├── images/                ← Full-resolution recipe scans (223 images)
-├── images-sm/             ← Smaller web-optimized versions (219 images)
-├── ocr/                   ← OCR transcription output (JSON per image)
 ├── website/               ← The web application
-│   ├── server.js          ← Express.js server
+│   ├── server.js          ← Express.js server with recipe management API
 │   ├── index.html         ← Login page
-│   ├── app.html           ← Cookbook + chat interface
+│   ├── app.html           ← Cookbook + chat + admin interface
 │   ├── style.css          ← Italian-themed styles
 │   ├── auth.js            ← Login/logout client logic
 │   ├── chat.js            ← Recipe browser and chat UI
+│   ├── admin.js           ← Admin recipe management panel
 │   ├── data/
-│   │   ├── recipes.json   ← 183 curated recipes (ingredients, instructions, images)
-│   │   └── users.json     ← Family member accounts (bcrypt hashed)
-│   └── recipe-images → ../images-sm  ← Symlinked image serving
-├── assets/
-├── forno-agent/           ← Nonna Forno AI agent persona
-└── print-layout/          ← Printable cookbook layouts
+│   │   ├── recipes.json   ← Your family's recipes (import yours!)
+│   │   └── users.json     ← Account configuration (bcrypt hashed)
+│   └── uploads/           ← Uploaded recipe images
+└── forno-agent/           ← Nonna AI agent persona
 ```
 
 ## ⚙️ Configuration
-
-All configuration is through environment variables:
 
 | Variable | Default | Description |
 |----------|---------|-------------|
@@ -96,54 +113,24 @@ All configuration is through environment variables:
 | `RECIPES_PATH` | `data/recipes.json` | Custom recipes JSON path |
 | `HTTPS_KEY_PATH` | — | Enable HTTPS: path to SSL key |
 | `HTTPS_CERT_PATH` | — | Enable HTTPS: path to SSL cert |
-| `RATE_LIMIT_MAX` | `10` | Max chat requests per minute |
-
-## 📖 Environment Variables Quick Reference
-
-```bash
-# Development (mock chat, no HTTPS)
-PORT=3087 MOCK_CHAT=true node server.js
-
-# Production (with HTTPS and OpenClaw AI)
-HTTPS_KEY_PATH=/etc/ssl/private/key.pem \
-HTTPS_CERT_PATH=/etc/ssl/certs/cert.pem \
-SESSION_SECRET=$(openssl rand -hex 32) \
-node server.js
-```
 
 ## 🔧 Admin Features
 
-Logged in as `famiglia` or `nonna` (admin users), you can manage family accounts:
+Admin users see an **Admin** button in the top bar. From there you can:
 
-- **`GET /api/users`** — List all users (no passwords)
-- **`POST /api/users`** — Add a new family member
-
-```bash
-# Example: add a new user
-curl -X POST http://localhost:3087/api/users \
-  -H "Content-Type: application/json" \
-  -d '{"username":"mario","password":"secret123","displayName":"Mario","role":"family"}' \
-  --cookie "forno_session=<your-session-cookie>"
-```
+- **Import** — Upload a JSON file of recipes (replace or merge)
+- **Recipes** — View all recipes with search and delete
+- **Add Recipe** — Add a single recipe through a form
+- **Export** — Download individual recipes as JSON files
 
 ## 📜 License
 
-The **code** in this project is licensed under the MIT License — see [LICENSE](LICENSE).
-
-The **recipe content** (text, images, transcriptions) is family material shared for personal, non-commercial use. If you'd like to feature these recipes elsewhere, please reach out.
-
-## 🧑‍🍳 About the Recipes
-
-These recipes were scanned from handwritten family recipe cards in November 2024. They represent generations of Italian-American cooking — cookies, cakes, breads, pastries, pasta, and more — each with its own story.
-
-The OCR transcription was done using AI, then curated into structured recipe data with parsed ingredients, instructions, and Nonna's original notes preserved in all their charming character.
+The **code** in this project is licensed under the MIT License — see [LICENSE](LICENSE). The recipe content you add is yours.
 
 ## 🙏 Credits
 
-- **Recipe scans & curation** — La Famiglia Abbondanza ❤️
-- **Built with** — [Express.js](https://expressjs.com/), [bcrypt](https://github.com/kelektiv/node.bcrypt.js)
-- **AI transcription** — Google Gemini API
-- **Nonna Forno** — An [OpenClaw](https://openclaw.ai) agent persona
+- Built with [Express.js](https://expressjs.com/) and [bcrypt](https://github.com/kelektiv/node.bcrypt.js)
+- Nonna AI agent built on [OpenClaw](https://openclaw.ai)
 
 ---
 

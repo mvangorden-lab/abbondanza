@@ -42,7 +42,14 @@ const sessions = new Map();
 const requestBuckets = new Map();
 
 app.use(express.json());
-// Serve recipe images from symlinked directory
+
+// Serve uploaded recipe images
+const UPLOADS_DIR = path.join(__dirname, 'uploads');
+if (!fs.existsSync(UPLOADS_DIR)) {
+  fs.mkdirSync(UPLOADS_DIR, { recursive: true });
+}
+app.use('/uploads', express.static(UPLOADS_DIR, { maxAge: '7d', immutable: true }));
+// Legacy recipe images path (local family data, may be absent)
 app.use('/recipe-images', express.static(path.join(__dirname, 'recipe-images'), {
   maxAge: '7d',
   immutable: true
@@ -273,7 +280,7 @@ app.post('/api/chat', requireSession, enforceChatRateLimit, async (req, res) => 
     if (!MOCK_CHAT && /ENOENT|openclaw CLI not found/i.test(error.message)) {
       const fallbackReply = generateMockReply(message);
       console.log('[forno-chat] Falling back to mock chat response');
-      return res.json({ reply: `👵 (Nonna Forno is in mock mode — OpenClaw not connected)\n\n${fallbackReply}` });
+      return res.json({ reply: `👵 (Nonna is in mock mode — OpenClaw not connected)\n\n${fallbackReply}` });
     }
     const status = /timed out/i.test(error.message) ? 504 : 502;
     res.status(status).json({ error: `Forno è occupata: ${error.message}` });
@@ -312,6 +319,75 @@ app.post('/api/users', requireSession, async (req, res) => {
   }
 
   res.json({ ok: true, username, displayName: displayName || username });
+});
+
+// Helper: read/write recipes
+function loadRecipes() {
+  try {
+    const raw = fs.readFileSync(RECIPES_PATH, 'utf8');
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveRecipes(recipes) {
+  fs.writeFileSync(RECIPES_PATH, JSON.stringify(recipes, null, 2));
+}
+
+function nextRecipeId(recipes) {
+  let max = 0;
+  for (const r of recipes) {
+    const num = parseInt((r.id || '').replace(/^r/, ''), 10);
+    if (num > max) max = num;
+  }
+  return `r${String(max + 1).padStart(3, '0')}`;
+}
+
+// Admin: Import recipes from JSON file
+app.post('/api/recipes/import', requireSession, async (req, res) => {
+  if (req.session.role !== 'admin') return res.status(403).json({ error: 'Admin only' });
+  const { recipes, mode } = req.body || {};
+  if (!Array.isArray(recipes)) return res.status(400).json({ error: 'recipes must be an array' });
+
+  let existing = loadRecipes();
+  let updated = mode === 'merge' ? [...existing, ...recipes] : recipes;
+
+  updated = updated.map((r, i) => {
+    if (!r.id) r.id = `r${String(i + 1).padStart(3, '0')}`;
+    if (!r.images) r.images = [];
+    return r;
+  });
+
+  saveRecipes(updated);
+  console.log('Imported ' + updated.length + ' recipes (mode: ' + (mode || 'replace') + ')');
+  res.json({ ok: true, count: updated.length });
+});
+
+// Admin: Add single recipe
+app.post('/api/recipes', requireSession, async (req, res) => {
+  if (req.session.role !== 'admin') return res.status(403).json({ error: 'Admin only' });
+  const recipe = req.body;
+  if (!recipe || !recipe.title) return res.status(400).json({ error: 'Recipe title is required' });
+
+  let existing = loadRecipes();
+  recipe.id = nextRecipeId(existing);
+  recipe.images = recipe.images || [];
+  existing.push(recipe);
+  saveRecipes(existing);
+  res.json({ ok: true, recipe });
+});
+
+// Admin: Delete recipe
+app.delete('/api/recipes/:id', requireSession, async (req, res) => {
+  if (req.session.role !== 'admin') return res.status(403).json({ error: 'Admin only' });
+  const { id } = req.params;
+  let existing = loadRecipes();
+  const filtered = existing.filter(r => r.id !== id);
+  if (filtered.length === existing.length) return res.status(404).json({ error: 'Recipe not found' });
+  saveRecipes(filtered);
+  res.json({ ok: true });
 });
 
 app.get('/{*path}', (req, res, next) => {

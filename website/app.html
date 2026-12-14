@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abbondanza — Nonna Forno's Kitchen</title>
+  <title>Family Cookbook — Nonna's Kitchen</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&family=Petit+Formal+Script&display=swap" rel="stylesheet">
@@ -13,11 +13,12 @@
   <header class="topbar parchment">
     <div class="topbar-left">
       <p class="eyebrow">La Famiglia</p>
-      <h1>Abbondanza!</h1>
+      <h1>Family Cookbook</h1>
     </div>
     <div class="topbar-right">
       <span id="recipeCount" class="recipe-counter"></span>
       <span id="userGreeting" class="user-greeting"></span>
+      <button id="adminBtn" class="btn-secondary" style="display:none">Admin</button>
       <button id="logoutBtn" class="btn-secondary">Log out</button>
     </div>
   </header>
@@ -46,14 +47,14 @@
       <div class="panel-head">
         <div>
           <p class="eyebrow">Kitchen Chat</p>
-          <h2>Ask Nonna Forno 👵</h2>
+          <h2>Ask Nonna 👵</h2>
         </div>
         <span class="badge">Food &amp; recipes only</span>
       </div>
       <div id="chatMessages" class="chat-messages">
         <article class="message nonna">
           <div class="bubble">
-            <strong>👵 Nonna Forno</strong>
+            <strong>👵 Nonna</strong>
             <div class="bubble-text">Ciao, caro! Ask me about any recipe in the cookbook, an ingredient, a technique, or just tell me what's in your fridge and I'll tell you what to cook. Andiamo!</div>
           </div>
         </article>
@@ -68,7 +69,86 @@
     </section>
   </main>
 
+  <div id="adminPanel" class="admin-panel hidden">
+    <div class="admin-overlay" onclick="toggleAdminPanel()"></div>
+    <div class="admin-modal parchment">
+      <div class="admin-header">
+        <h2>🍳 Manage Recipes</h2>
+        <button class="btn-secondary small" onclick="toggleAdminPanel()">✕</button>
+      </div>
+
+      <div class="admin-tabs">
+        <button class="admin-tab active" data-tab="import-tab">Import</button>
+        <button class="admin-tab" data-tab="recipes-tab">Recipes</button>
+        <button class="admin-tab" data-tab="add-tab">Add Recipe</button>
+      </div>
+
+      <!-- Import Tab -->
+      <div id="import-tab" class="admin-tab-content">
+        <h3>Import Recipes from File</h3>
+        <p class="muted small">Upload a JSON file with your family recipes. The format should match the app&#39;s recipe schema (array of objects with title, ingredients, instructions, etc.). You can replace all recipes or merge with existing ones.</p>
+        <div class="import-area" id="importArea" ondragover="event.preventDefault()" ondrop="handleFileDrop(event)">
+          <p>📄 Drag &amp; drop a recipes JSON file here</p>
+          <p class="muted small">or</p>
+          <input type="file" id="fileInput" accept=".json" onchange="handleFileSelect(event)" class="hidden" />
+          <button class="btn-secondary small" onclick="document.getElementById('fileInput').click()">Browse Files</button>
+        </div>
+        <div class="import-options hidden" id="importOptions">
+          <p id="fileName" class="small"></p>
+          <label class="import-mode">
+            <input type="radio" name="importMode" value="replace" checked />
+            <span>Replace all recipes</span>
+          </label>
+          <label class="import-mode">
+            <input type="radio" name="importMode" value="merge" />
+            <span>Merge with existing</span>
+          </label>
+          <button class="btn-primary" onclick="importRecipes()">Import Recipes</button>
+          <p id="importStatus" class="status-text"></p>
+        </div>
+      </div>
+
+      <!-- Recipes Tab -->
+      <div id="recipes-tab" class="admin-tab-content hidden">
+        <div class="admin-recipe-controls">
+          <input type="search" id="adminRecipeSearch" placeholder="Search recipes..." class="search-input" />
+          <span id="adminRecipeCount" class="recipe-counter"></span>
+        </div>
+        <div id="adminRecipeList" class="admin-recipe-list">
+          <p class="muted small">Loading recipes...</p>
+        </div>
+      </div>
+
+      <!-- Add Recipe Tab -->
+      <div id="add-tab" class="admin-tab-content hidden">
+        <h3>Add a New Recipe</h3>
+        <form id="addRecipeForm" class="stack-sm">
+          <label><span>Recipe Title *</span><input type="text" name="title" required /></label>
+          <label><span>Category</span>
+            <select name="category">
+              <option value="cookies">Cookies</option>
+              <option value="cakes">Cakes</option>
+              <option value="breads">Breads</option>
+              <option value="pies">Pies</option>
+              <option value="pastries">Pastries</option>
+              <option value="savory">Savory</option>
+              <option value="other">Other</option>
+            </select>
+          </label>
+          <label><span>Description</span><textarea name="description" rows="2"></textarea></label>
+          <label><span>Servings</span><input type="text" name="servings" /></label>
+          <label><span>Ingredients (one per line)</span><textarea name="ingredients" rows="4" placeholder="2 cups flour&#10;1 cup sugar&#10;..."></textarea></label>
+          <label><span>Instructions (one step per line)</span><textarea name="instructions" rows="4" placeholder="Preheat oven to 350°F&#10;Mix dry ingredients&#10;..."></textarea></label>
+          <label><span>Nonna&#39;s Notes</span><textarea name="nonna_notes" rows="2"></textarea></label>
+          <button type="submit" class="btn-primary">Add Recipe</button>
+          <p id="addRecipeStatus" class="status-text"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
   <script src="auth.js?v=1777177929"></script>
   <script src="chat.js?v=1777177929"></script>
+  <script src="admin.js?v=1777177929"></script>
 </body>
 </html>

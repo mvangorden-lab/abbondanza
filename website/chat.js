@@ -1,4 +1,4 @@
-/* Abbondanza — Recipe browser + Nonna Forno chat */
+/* Family Cookbook — Recipe browser + Nonna chat */
 
 let allRecipes = [];
 let activeCategory = 'all';
@@ -136,7 +136,7 @@ function appendMessage(role, text) {
 
   article.innerHTML = `
     <div class="bubble">
-      <strong>${role === 'user' ? 'You' : '👵 Nonna Forno'}</strong>
+      <strong>${role === 'user' ? 'You' : '👵 Nonna'}</strong>
       <div class="bubble-text">${role === 'user' ? esc(text) : formatted}</div>
     </div>
   `;
@@ -152,7 +152,7 @@ function setTyping(on) {
   const el = document.createElement('article');
   el.id = 'typingIndicator';
   el.className = 'message nonna typing';
-  el.innerHTML = '<div class="bubble"><strong>👵 Nonna Forno</strong><p class="dots">thinking<span>.</span><span>.</span><span>.</span></p></div>';
+  el.innerHTML = '<div class="bubble"><strong>👵 Nonna</strong><p class="dots">thinking<span>.</span><span>.</span><span>.</span></p></div>';
   wrap.appendChild(el);
   wrap.scrollTop = wrap.scrollHeight;
 }

@@ -1,37 +1,12 @@
 {
   "famiglia": {
     "hash": "$2b$12$9O10x26mkPvvewxtIxAAleY6w.mGquAMFzUQsaQ104v5d6e1KvZYK",
-    "display_name": "La Famiglia",
+    "display_name": "Admin",
     "role": "admin"
   },
   "nonna": {
     "hash": "$2b$12$kv971/up6/Xj2mZ0gXS13.5HzuNb9FxrGFol2TviXEeHzFexFw3Ry",
     "display_name": "Nonna",
     "role": "admin"
-  },
-  "catherine": {
-    "hash": "$2b$12$sv4/i2dwqGoIhfGeVOM6zOtNEHZ4YbsL1XOQ9/2lQQmuRjzcYpAh2",
-    "display_name": "Catherine",
-    "role": "family"
-  },
-  "thad": {
-    "hash": "$2b$12$GNBBt/54j44tvjAcVM3q7urpqlNwlnuEdBWfKS7cpBSKkzGiMJhgi",
-    "display_name": "Thad",
-    "role": "family"
-  },
-  "maria": {
-    "hash": "$2b$12$2zhKovgdBMKHHtskx3E6E.Ph/E2XxEjzYXToFjI5v3VQgValaX/z2",
-    "display_name": "Maria",
-    "role": "family"
-  },
-  "sarah": {
-    "hash": "$2b$12$YKk/XLqV8Qr.vEJVXd.CVu7YYXblqenaw0hsiQTAns9ZDVtnDvADO",
-    "display_name": "Sarah",
-    "role": "family"
-  },
-  "joey": {
-    "hash": "$2b$12$oVmBDepk7PQ2SrLq7YnGA.YmFkPmBEy4iXHtKDgU0.mABPmYntWcu",
-    "display_name": "Joey",
-    "role": "family"
   }
 }
