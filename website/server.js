@@ -17,8 +17,11 @@ const OPENCLAW_CHAT_URL = process.env.OPENCLAW_CHAT_URL || 'http://127.0.0.1:300
 const OPENCLAW_AGENT = process.env.OPENCLAW_AGENT || 'forno';
 const OPENCLAW_BIN = process.env.OPENCLAW_BIN || '/home/marcus/.npm-global/bin/openclaw';
 const CHAT_TIMEOUT_MS = 95_000;
+const THINKING_WARNING_MS = 60_000;
 const RATE_LIMIT_WINDOW_MS = 60_000;
 const RATE_LIMIT_MAX = 10;
+const MOCK_CHAT = process.env.MOCK_CHAT === 'true';
+const USE_HTTPS = !!(process.env.HTTPS_KEY_PATH && process.env.HTTPS_CERT_PATH);
 
 const USERS_PATH = path.join(__dirname, 'data', 'users.json');
 
@@ -112,7 +115,39 @@ function enforceChatRateLimit(req, res, next) {
   next();
 }
 
+function generateMockReply(message) {
+  const msg = message.toLowerCase();
+  const recipes = JSON.parse(fs.readFileSync(RECIPES_PATH, 'utf8'));
+  const titles = recipes.filter(r => !r.is_blank).map(r => r.title).filter(Boolean);
+
+  if (msg.includes('hello') || msg.includes('ciao') || msg.includes('hi')) {
+    return 'Ciao, caro! Welcome to Nonna\'s kitchen. Ask me about any recipe, ingredient, or technique. Mangia bene, ridi spesso!';
+  }
+  if (msg.includes('thank') || msg.includes('grazie')) {
+    return 'Prego, my dear! Cooking is love made visible. Come back anytime!';
+  }
+  if (msg.includes('recipe') || msg.includes('cook') || msg.includes('make') || msg.includes('bake') || msg.includes('how')) {
+    const randomRecipe = titles[Math.floor(Math.random() * titles.length)];
+    return `Ah, you want to cook! Let me tell you about ${randomRecipe} — it\'s a family favorite. The secret is always patience and good ingredients. Check the cookbook on the left for the full recipe, and remember: in cucina non si butta via niente!`;
+  }
+  if (msg.includes('ingredient') || msg.includes('substitut')) {
+    return 'In the old country, we used what we had. No buttermilk? Add a spoonful of vinegar to milk. No eggs? Mashed banana works in a pinch. No wine? Then send Nonna to the store, because that\'s a real emergency!';
+  }
+  if (msg.includes('nonna') || msg.includes('cooki') || msg.includes('dessert') || msg.includes('cake')) {
+    return 'Dolci! Dolci! We have so many wonderful cookies and cakes in the cookbook — Pineapple Cookies, Cannoli, Amaretti, Zeppoli... Each one has a story. Look through the recipes on the left and let me know which one catches your eye!';
+  }
+  if (msg.includes('pasta') || msg.includes('sauce') || msg.includes('dinner') || msg.includes('chicken')) {
+    return 'For a proper Italian dinner, start with something from the cookbook. I see we have Chicken Sorrento, Fettuccine Alfredo, and Arancini di riso. The secret to a good sauce? Low and slow, like Nonna says: "Piano, piano — si arriva lontano."';
+  }
+
+  const randomRecipe = titles[Math.floor(Math.random() * titles.length)];
+  return `Mamma mia, what a question! You know what reminds me of? ${randomRecipe}. It\'s one of those recipes that takes me right back to the old kitchen. Check the cookbook, ask me more — I could talk about food all day!`;
+}
+
 async function invokeFornoAgent(message, username, displayName) {
+  if (MOCK_CHAT) {
+    return generateMockReply(message);
+  }
   const sessionId = `forno-web-${username}`;
   const args = [
     'agent',
@@ -185,7 +220,8 @@ app.post('/api/login', async (req, res) => {
     role: user.role || 'family',
     createdAt: Date.now()
   });
-  res.setHeader('Set-Cookie', `${SESSION_COOKIE}=${signedSession}; HttpOnly; Path=/; SameSite=Lax; Secure`);
+  const secureFlag = USE_HTTPS ? '; Secure' : '';
+  res.setHeader('Set-Cookie', `${SESSION_COOKIE}=${signedSession}; HttpOnly; Path=/; SameSite=Lax${secureFlag}`);
   res.json({ ok: true, username, displayName: user.display_name || username });
 });
 
@@ -194,7 +230,8 @@ app.post('/api/logout', (req, res) => {
   if (session) {
     sessions.delete(session.id);
   }
-  res.setHeader('Set-Cookie', `${SESSION_COOKIE}=; HttpOnly; Path=/; Max-Age=0; SameSite=Lax; Secure`);
+  const secureFlag = USE_HTTPS ? '; Secure' : '';
+  res.setHeader('Set-Cookie', `${SESSION_COOKIE}=; HttpOnly; Path=/; Max-Age=0; SameSite=Lax${secureFlag}`);
   res.json({ ok: true });
 });
 
@@ -232,6 +269,12 @@ app.post('/api/chat', requireSession, enforceChatRateLimit, async (req, res) => 
     res.json({ reply });
   } catch (error) {
     console.error('[forno-chat]', error.message);
+    // Fall back to mock chat when OpenClaw isn't available
+    if (!MOCK_CHAT && /ENOENT|openclaw CLI not found/i.test(error.message)) {
+      const fallbackReply = generateMockReply(message);
+      console.log('[forno-chat] Falling back to mock chat response');
+      return res.json({ reply: `👵 (Nonna Forno is in mock mode — OpenClaw not connected)\n\n${fallbackReply}` });
+    }
     const status = /timed out/i.test(error.message) ? 504 : 502;
     res.status(status).json({ error: `Forno è occupata: ${error.message}` });
   }
